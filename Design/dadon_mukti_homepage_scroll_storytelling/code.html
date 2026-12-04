@@ -1,0 +1,823 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dadon Mukti (দাদন মুক্তি) — Know Your Debt. Find a Fairer Way.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-midnight-navy': '#101E2D',
+        'warm-ivory': '#F5F2EA',
+        'teal': '#168C83',
+        'soft-mint': '#B8D8CA',
+        'warm-amber': '#E7A75E',
+        'dark-charcoal': '#202B35',
+        'muted-grey': '#7D898D',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#101E2D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D5E4F9',
+        'light-on-primary-container': '#0E1C2B',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B8D8CA',
+        'light-on-secondary-container': '#00201D',
+        'light-tertiary': '#855310',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDF',
+        'light-on-tertiary-container': '#2B1700',
+        'light-surface': '#F5F2EA',
+        'light-surface-dim': '#EAE5D9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F3',
+        'light-surface-container': '#F0ECE2',
+        'light-surface-container-high': '#E6E1D5',
+        'light-on-surface': '#101E2D',
+        'light-on-surface-variant': '#3D494C',
+        'light-outline': '#556064',
+        'light-outline-variant': '#D8E5E9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#B8D8CA',
+        'dark-on-primary': '#00201D',
+        'dark-primary-container': '#243141',
+        'dark-on-primary-container': '#D5E4F9',
+        'dark-secondary': '#56BBB1',
+        'dark-on-secondary': '#00201D',
+        'dark-secondary-container': '#003733',
+        'dark-on-secondary-container': '#90F4E9',
+        'dark-tertiary': '#E7A75E',
+        'dark-on-tertiary': '#2B1700',
+        'dark-tertiary-container': '#482900',
+        'dark-on-tertiary-container': '#FFDDBB',
+        'dark-surface': '#101E2D',
+        'dark-surface-dim': '#0E1C2B',
+        'dark-surface-container-lowest': '#0E1C2B',
+        'dark-surface-container-low': '#162638',
+        'dark-surface-container': '#202B35',
+        'dark-surface-container-high': '#2A3845',
+        'dark-on-surface': '#F5F2EA',
+        'dark-on-surface-variant': '#BCC9CD',
+        'dark-outline': '#879397',
+        'dark-outline-variant': '#3A4859',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#410002',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'scroll-scene': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'scroll-scene': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'scroll-scene': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    body { font-family: "Be Vietnam Pro", "Noto Sans Bengali", sans-serif; }
+    .scene-panel { transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+    .scene-panel.is-hidden { opacity: 0; transform: translateY(16px); pointer-events: none; position: absolute; inset: 0; }
+    .scene-panel.is-active { opacity: 1; transform: translateY(0); position: relative; }
+    @media (prefers-reduced-motion: reduce) {
+      .scene-panel, * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Site Navigation -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shield_with_heart</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-sm" class="font-headline text-title-sm text-light-on-surface tracking-tight leading-none">DADON MUKTI</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant leading-tight">দাদন মুক্তি · Know Your Debt</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-gutter-lg" aria-label="Primary navigation">
+        <a href="#story" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">Home</a>
+        <a href="#how-it-works" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">How It Works</a>
+        <a href="#core-tools" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">Loan Calculator</a>
+        <a href="#partners" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">MFI Partners</a>
+        <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <div class="inline-flex items-center rounded border border-light-outline-variant bg-light-surface-container-lowest p-0.5" role="group" aria-label="Language selector">
+          <button type="button" id="lang-en" onclick="setLang(&#39;en&#39;)" class="px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md transition-colors">EN</button>
+          <button type="button" id="lang-bn" onclick="setLang(&#39;bn&#39;)" class="px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors">বাংলা</button>
+        </div>
+        <a href="../auth/LoginRegister.html" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary hover:bg-dark-charcoal transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Login / Register</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- CINEMATIC SCROLL-DRIVEN STORYTELLING -->
+    <section id="story" class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg pt-gutter-xl pb-section">
+      <!-- Progress Rail -->
+      <div class="hidden lg:flex items-center justify-between border-b border-light-outline-variant pb-gutter-md mb-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-2 h-2 rounded-full bg-light-secondary" aria-hidden="true"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Cinematic Journey · From Financial Uncertainty to Clarity</span>
+        </div>
+        <div class="flex items-center gap-gutter-xs" id="scene-dots" aria-label="Story progress">
+          <button type="button" onclick="activateScene(1)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary">01 Burden</button>
+          <button type="button" onclick="activateScene(2)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">02 Cost</button>
+          <button type="button" onclick="activateScene(3)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">03 Risk</button>
+          <button type="button" onclick="activateScene(4)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">04 Fairer Way</button>
+          <button type="button" onclick="activateScene(5)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">05 Rin Khata</button>
+          <button type="button" onclick="activateScene(6)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">06 Portals</button>
+          <button type="button" onclick="activateScene(7)" class="scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant">07 Clarity</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- LEFT COLUMN: 7 Narrative Scenes -->
+        <div class="lg:col-span-5 flex flex-col gap-16 lg:gap-48 lg:pb-32">
+
+          <!-- Scene 01 — The Burden -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase tracking-wider">Scene 01 · The Burden</span>
+            <h1 id="hero-title" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Know Your Debt. Find a Fairer Way.
+            </h1>
+            <p id="hero-subtitle" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Understand your existing loan, discover better financial options, and manage repayments transparently.
+            </p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="../borrower-dashboard/BorrowerOverview.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-dark-charcoal transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calculate</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Check My Loan</span>
+              </a>
+              <a href="#how-it-works" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore How It Works</span>
+              </a>
+            </div>
+            <!-- Mobile inline visual for Scene 01 -->
+            <div class="lg:hidden mt-gutter-md rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9gT1LbPrlsJt036XwW8W1ZhHgdAPw9SgMAt3QitPJBAT8g23MYTnqeWPL9df7HJRseBN50zMfXArbZGDjGyy49LYe34c8Xsvs_72mIW8RntgMVfgnP4BT2Cvlc7TDqomc06h7ga-VEw20Ri-RrUfvKoJDG1tEeBxLvhKVwtbTz37xeLznUyXXxdtf4d-i44TjBn0eFmMKyvv6Baum-YQCKzrzLWdnP5LBahB-X8B9rO_kqhB2Fn37vdVneYrWUYoTXJ2YEQ" alt="Bangladeshi small shopkeeper reviewing loan receipts" class="w-full h-56 object-cover">
+            </div>
+          </article>
+
+          <!-- Scene 02 — Know Your Debt -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="2">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Scene 02 · Know Your Debt</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Know What Your Loan Really Costs.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Informal &#34;dadon&#34; loans often hide their real price inside small daily installments. When scattered receipts are organized, a ৳10,000 loan over 60 days reveals ৳2,000 in extra cost.
+            </p>
+            <div class="p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Illustrative sample data · 60-day cycle</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary tabular-nums">+৳2,000 extra</span>
+            </div>
+          </article>
+
+          <!-- Scene 03 — Understand Your Risk -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="3">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary uppercase tracking-wider">Scene 03 · Understand Your Risk</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Understand the Pressure Before It Becomes a Problem.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Compare monthly income against essential household expenses and loan installments. Our transparent rule-based simulation highlights repayment pressure early—never an opaque AI credit decision.
+            </p>
+          </article>
+
+          <!-- Scene 04 — Find a Fairer Way -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="4">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Scene 04 · Find a Fairer Way</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Explore a Better Financial Path.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              See an illustrative side-by-side comparison between an informal loan and potential MFI/NGO alternatives—comparing total repayment, schedule, fees, and eligibility conditions without promising approval.
+            </p>
+          </article>
+
+          <!-- Scene 05 — Take Control with Rin Khata -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Scene 05 · Rin Khata</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Every Payment. Every Record. One Clear Picture.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Replace easily lost paper slips with Rin Khata (ঋণ খাতা)—a structured digital loan passbook showing total payable, amount paid, remaining balance, and upcoming installments.
+            </p>
+          </article>
+
+          <!-- Scene 06 — Two Portals. One Connected Journey -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="6">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase tracking-wider">Scene 06 · Connected Ecosystem</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              One Transparent Journey for Both Sides.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Borrowers share loan summaries only with explicit consent. Partner MFI/NGO officers review demo referral leads, create loan accounts, and mark installments paid—updating Rin Khata in the shared browser ledger.
+            </p>
+          </article>
+
+          <!-- Scene 07 — Final Resolution -->
+          <article class="story-step flex flex-col gap-gutter-md" data-scene="7">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Scene 07 · Financial Clarity</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Your Debt Doesn&#39;t Define Your Future.
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+              Take the first step toward understanding your debt and making more informed financial decisions.
+            </p>
+            <div class="pt-gutter-sm">
+              <a href="../borrower-dashboard/BorrowerOverview.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-light-secondary text-light-on-secondary hover:bg-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Start Your Debt Reality Check</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- RIGHT COLUMN: Sticky Evolving Visual Stage (Desktop) -->
+        <div class="hidden lg:block lg:col-span-7 lg:sticky lg:top-24">
+          <div class="relative rounded-xl bg-light-surface-container-lowest border border-light-outline-variant shadow-lg overflow-hidden min-h-[540px] p-gutter-xl flex flex-col justify-between">
+            <!-- Stage Header -->
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span id="stage-badge" class="px-gutter-sm py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">Scene 01 · The Burden</span>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Illustrative Sample Data</span>
+            </div>
+
+            <!-- Evolving Visual Container -->
+            <div class="relative flex-1 flex items-center justify-center py-gutter-lg">
+
+              <!-- STAGE 1: The Burden -->
+              <div id="visual-1" class="scene-panel is-active w-full flex flex-col gap-gutter-md">
+                <div class="relative rounded-lg overflow-hidden border border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9gT1LbPrlsJt036XwW8W1ZhHgdAPw9SgMAt3QitPJBAT8g23MYTnqeWPL9df7HJRseBN50zMfXArbZGDjGyy49LYe34c8Xsvs_72mIW8RntgMVfgnP4BT2Cvlc7TDqomc06h7ga-VEw20Ri-RrUfvKoJDG1tEeBxLvhKVwtbTz37xeLznUyXXxdtf4d-i44TjBn0eFmMKyvv6Baum-YQCKzrzLWdnP5LBahB-X8B9rO_kqhB2Fn37vdVneYrWUYoTXJ2YEQ" alt="Small business owner reviewing informal loan notes" class="w-full h-72 object-cover">
+                  <div class="p-gutter-md bg-light-surface-container-low border-t border-light-outline-variant grid grid-cols-3 gap-gutter-sm">
+                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Handwritten Slip</span>
+                      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">৳10,000</span>
+                    </div>
+                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Daily Installment</span>
+                      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-tertiary tabular-nums">৳200 / day</span>
+                    </div>
+                    <div class="p-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant">
+                      <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block">Unclear Cost</span>
+                      <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-error tabular-nums">60 Days</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STAGE 2: Know Your Debt -->
+              <div id="visual-2" class="scene-panel is-hidden w-full flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-2 gap-gutter-md">
+                  <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block mb-gutter-xs">Amount Borrowed</span>
+                    <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-on-surface tabular-nums">৳10,000</span>
+                  </div>
+                  <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block mb-gutter-xs">Total Repayment</span>
+                    <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-on-surface tabular-nums">৳12,000</span>
+                  </div>
+                  <div class="p-gutter-lg rounded-md bg-light-tertiary-container border border-warm-amber">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-tertiary-container block mb-gutter-xs">Extra Cost Revealed</span>
+                    <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-on-tertiary-container tabular-nums">৳2,000</span>
+                  </div>
+                  <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant block mb-gutter-xs">Loan Duration</span>
+                    <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-on-surface tabular-nums">60 Days</span>
+                  </div>
+                </div>
+                <div class="p-gutter-md rounded-md bg-light-primary text-light-on-primary flex items-center justify-between">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">Effective Annualized Flat Cost (Illustrative)</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-warm-amber tabular-nums">122% / yr</span>
+                </div>
+              </div>
+
+              <!-- STAGE 3: Understand Your Risk -->
+              <div id="visual-3" class="scene-panel is-hidden w-full flex flex-col gap-gutter-md">
+                <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+                  <div class="flex items-center justify-between">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Monthly Cashflow Balance</span>
+                    <span data-design-text-token="label-md" class="px-gutter-sm py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">Repayment Pressure: HIGH</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-sm">
+                    <div class="flex justify-between text-body-sm">
+                      <span class="text-light-on-surface-variant">Monthly Income</span>
+                      <span class="font-mono tabular-nums font-semibold">৳18,000</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-light-surface-container-high overflow-hidden">
+                      <div class="h-full bg-light-secondary rounded-full" style="width: 100%"></div>
+                    </div>
+                    <div class="flex justify-between text-body-sm mt-gutter-xs">
+                      <span class="text-light-on-surface-variant">Essential Expenses (64%)</span>
+                      <span class="font-mono tabular-nums font-semibold">৳11,500</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-light-surface-container-high overflow-hidden">
+                      <div class="h-full bg-light-primary rounded-full" style="width: 64%"></div>
+                    </div>
+                    <div class="flex justify-between text-body-sm mt-gutter-xs">
+                      <span class="text-light-on-surface-variant">Loan Installments (33%)</span>
+                      <span class="font-mono tabular-nums font-semibold text-light-error">৳6,000</span>
+                    </div>
+                    <div class="w-full h-3 rounded-full bg-light-surface-container-high overflow-hidden">
+                      <div class="h-full bg-warm-amber rounded-full" style="width: 33%"></div>
+                    </div>
+                  </div>
+                  <div class="border-t border-light-outline-variant pt-gutter-sm flex items-center justify-between">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Remaining Buffer</span>
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-error tabular-nums">৳500 / month</span>
+                  </div>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Rule-based simulation only — not an AI credit score or lending decision.
+                </p>
+              </div>
+
+              <!-- STAGE 4: Find a Fairer Way -->
+              <div id="visual-4" class="scene-panel is-hidden w-full grid grid-cols-2 gap-gutter-md">
+                <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Existing Informal Loan</span>
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-on-surface tabular-nums">৳12,000</span>
+                  <ul class="text-body-sm text-light-on-surface-variant flex flex-col gap-1.5 mt-gutter-xs">
+                    <li>• Extra cost: <strong class="font-mono tabular-nums">৳2,000</strong></li>
+                    <li>• Schedule: Daily ৳200</li>
+                    <li>• Duration: 60 Days</li>
+                    <li>• No written receipt</li>
+                  </ul>
+                </div>
+                <div class="p-gutter-lg rounded-md bg-light-secondary-container border border-teal flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-secondary-container">Illustrative MFI Alternative</span>
+                  <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-light-on-secondary-container tabular-nums">৳11,000</span>
+                  <ul class="text-body-sm text-light-on-secondary-container flex flex-col gap-1.5 mt-gutter-xs">
+                    <li>• Est. difference: <strong class="font-mono tabular-nums">৳1,000 saved</strong></li>
+                    <li>• Schedule: Weekly / Monthly</li>
+                    <li>• Transparent fee &amp; passbook</li>
+                    <li>• Subject to MFI eligibility</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- STAGE 5: Rin Khata -->
+              <div id="visual-5" class="scene-panel is-hidden w-full flex flex-col gap-gutter-md">
+                <div class="rounded-md border border-light-outline-variant bg-light-surface-container-low p-gutter-md grid grid-cols-4 gap-gutter-sm">
+                  <div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant block">Loan</span>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums">৳11,000</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant block">Paid</span>
+                    <span class="font-mono text-mono-md text-light-secondary tabular-nums">৳5,500</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant block">Remaining</span>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums">৳5,500</span>
+                  </div>
+                  <div>
+                    <span class="font-label text-label-sm text-light-on-surface-variant block">Progress</span>
+                    <span class="font-mono text-mono-md text-light-secondary tabular-nums">50%</span>
+                  </div>
+                </div>
+                <div class="rounded-md border border-light-outline-variant overflow-hidden">
+                  <table class="w-full text-left border-collapse">
+                    <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                      <tr>
+                        <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant">Installment</th>
+                        <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant">Date</th>
+                        <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant text-right">Amount</th>
+                        <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant">Status</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-light-outline-variant text-body-sm">
+                      <tr>
+                        <td class="px-gutter-md py-2.5">Installment #01</td>
+                        <td class="px-gutter-md py-2.5 text-light-on-surface-variant">12 Nov 2026</td>
+                        <td class="px-gutter-md py-2.5 text-right font-mono tabular-nums">৳2,750</td>
+                        <td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Paid</span></td>
+                      </tr>
+                      <tr>
+                        <td class="px-gutter-md py-2.5">Installment #02</td>
+                        <td class="px-gutter-md py-2.5 text-light-on-surface-variant">26 Nov 2026</td>
+                        <td class="px-gutter-md py-2.5 text-right font-mono tabular-nums">৳2,750</td>
+                        <td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Paid</span></td>
+                      </tr>
+                      <tr>
+                        <td class="px-gutter-md py-2.5">Installment #03</td>
+                        <td class="px-gutter-md py-2.5 text-light-on-surface-variant">10 Dec 2026</td>
+                        <td class="px-gutter-md py-2.5 text-right font-mono tabular-nums">৳2,750</td>
+                        <td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Upcoming</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- STAGE 6: Two Portals. One Connected Journey -->
+              <div id="visual-6" class="scene-panel is-hidden w-full flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-3 gap-gutter-md items-center">
+                  <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-center">
+                    <span class="material-symbols-outlined text-light-secondary text-[28px] mb-1" aria-hidden="true">person</span>
+                    <p class="font-headline text-title-sm text-light-on-surface">Borrower Portal</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Consent-first referral &amp; Rin Khata</p>
+                  </div>
+                  <div class="p-gutter-md rounded-md bg-light-primary text-light-on-primary text-center">
+                    <span class="material-symbols-outlined text-soft-mint text-[28px] mb-1" aria-hidden="true">sync_alt</span>
+                    <p class="font-headline text-title-sm">Shared Demo Ledger</p>
+                    <p class="font-body text-body-sm text-soft-mint mt-1">Browser-synced records</p>
+                  </div>
+                  <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-center">
+                    <span class="material-symbols-outlined text-light-primary text-[28px] mb-1" aria-hidden="true">account_balance</span>
+                    <p class="font-headline text-title-sm text-light-on-surface">MFI / NGO Portal</p>
+                    <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Lead review &amp; payment marking</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- STAGE 7: Final Resolution -->
+              <div id="visual-7" class="scene-panel is-hidden w-full flex flex-col gap-gutter-md">
+                <div class="p-gutter-lg rounded-md bg-light-primary text-light-on-primary flex flex-col gap-gutter-md">
+                  <div class="flex items-center justify-between">
+                    <span class="font-headline text-title-lg">Clarity Achieved · Rahim Ahmed</span>
+                    <span class="px-gutter-sm py-1 rounded-full bg-teal text-pure-white font-label text-label-md">On Track</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-gutter-md border-t border-dark-outline-variant pt-gutter-md">
+                    <div>
+                      <span class="font-label text-label-sm text-soft-mint block">Debt Understood</span>
+                      <span class="font-mono text-mono-md tabular-nums">৳10,000</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-soft-mint block">Est. Savings Path</span>
+                      <span class="font-mono text-mono-md tabular-nums">৳1,000+</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-soft-mint block">Passbook</span>
+                      <span class="font-mono text-mono-md tabular-nums">100% Clear</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Stage Footer Controls -->
+            <div class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-md">
+              <span id="stage-caption" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Scroll or click steps above to follow the transformation.</span>
+              <div class="flex items-center gap-gutter-xs">
+                <button type="button" onclick="stepScene(-1)" aria-label="Previous scene" class="w-8 h-8 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+                </button>
+                <button type="button" onclick="stepScene(1)" aria-label="Next scene" class="w-8 h-8 rounded border border-light-outline-variant flex items-center justify-center hover:bg-light-surface-container">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORTING SECTION 1: Four Core Tools -->
+    <section id="core-tools" class="bg-light-surface-container-lowest border-y border-light-outline-variant py-section">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">Built for Borrowers</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface mt-gutter-xs">Four tools. One clearer financial picture.</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">Every figure is illustrative sample data, while every calculation runs transparently in your browser.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <a href="../borrower-dashboard/BorrowerOverview.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg hover:border-teal transition-colors flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="material-symbols-outlined text-light-secondary text-[24px] mb-gutter-sm" aria-hidden="true">calculate</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Debt Reality Check</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Understand the real cost of your existing informal loan.</p>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1">Try it now <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../borrower-dashboard/BorrowerOverview.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg hover:border-teal transition-colors flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="material-symbols-outlined text-light-tertiary text-[24px] mb-gutter-sm" aria-hidden="true">monitoring</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Risk Analysis</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Identify repayment pressure using transparent, rule-based checks.</p>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1">Try it now <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../borrower-dashboard/BorrowerOverview.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg hover:border-teal transition-colors flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="material-symbols-outlined text-light-secondary text-[24px] mb-gutter-sm" aria-hidden="true">compare_arrows</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Escape Plan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Compare fairer illustrative MFI/NGO alternatives side by side.</p>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1">Try it now <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></span>
+          </a>
+
+          <a href="../borrower-dashboard/BorrowerOverview.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg hover:border-teal transition-colors flex flex-col justify-between gap-gutter-md">
+            <div>
+              <span class="material-symbols-outlined text-light-primary text-[24px] mb-gutter-sm" aria-hidden="true">menu_book</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Rin Khata</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Track every installment through a digital loan passbook.</p>
+            </div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary inline-flex items-center gap-1">Try it now <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORTING SECTION 2: How It Works (6 Steps) -->
+    <section id="how-it-works" class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-section">
+      <div class="max-w-2xl mb-gutter-xl">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">The Journey</span>
+        <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface mt-gutter-xs">From an unclear loan to a fair plan.</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="font-mono text-mono-md text-light-secondary">01</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface mt-gutter-xs">Enter Loan Details</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Add what you borrowed, what you repay, and how often.</p>
+        </div>
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="font-mono text-mono-md text-light-secondary">02</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface mt-gutter-xs">Calculate Real Cost</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">See the extra cost, income ratio, and illustrative annual rates.</p>
+        </div>
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="font-mono text-mono-md text-light-secondary">03</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface mt-gutter-xs">Analyze Repayment Risk</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">A transparent, rule-based pressure score — not a credit decision.</p>
+        </div>
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="font-mono text-mono-md text-light-secondary">04</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface mt-gutter-xs">Compare MFI Options</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Illustrative MFI/NGO plans side by side with estimated savings.</p>
+        </div>
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="font-mono text-mono-md text-light-secondary">05</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface mt-gutter-xs">Submit Referral</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Share your loan summary with one partner, with explicit consent.</p>
+        </div>
+        <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="font-mono text-mono-md text-light-secondary">06</span>
+          <h3 class="font-headline text-title-lg text-light-on-surface mt-gutter-xs">Track Repayments</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Officer marks an installment paid; your Rin Khata updates live.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORTING SECTION 3: MFI / NGO Partners -->
+    <section id="partners" class="bg-light-surface-container-lowest border-y border-light-outline-variant py-section">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="max-w-2xl mb-gutter-xl">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary uppercase tracking-wider">MFI / NGO Partners</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface mt-gutter-xs">Illustrative plans, not loan offers.</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">Sample partners used for comparison inside this prototype. Names, rates, and estimated savings are illustrative only.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Bikash Microfinance</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">MFI · Illustrative Partner</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">20% / yr</span>
+            </header>
+            <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Est. repayment</span><span class="font-mono tabular-nums font-semibold">৳10,330</span></div>
+              <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Est. savings</span><span class="font-mono tabular-nums font-semibold text-light-secondary">৳1,670</span></div>
+            </div>
+            <footer>
+              <a href="../borrower-dashboard/BorrowerOverview.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-dark-charcoal transition-colors font-label text-label-lg">See comparison</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Subarna Foundation</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">NGO-MFI · Illustrative Partner</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">24% / yr</span>
+            </header>
+            <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Est. repayment</span><span class="font-mono tabular-nums font-semibold">৳10,390</span></div>
+              <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Est. savings</span><span class="font-mono tabular-nums font-semibold text-light-secondary">৳1,610</span></div>
+            </div>
+            <footer>
+              <a href="../borrower-dashboard/BorrowerOverview.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-dark-charcoal transition-colors font-label text-label-lg">See comparison</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Nabodoy NGO</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">NGO · Illustrative Partner</p>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">28% / yr</span>
+            </header>
+            <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Est. repayment</span><span class="font-mono tabular-nums font-semibold">৳10,460</span></div>
+              <div class="flex justify-between text-body-sm"><span class="text-light-on-surface-variant">Est. savings</span><span class="font-mono tabular-nums font-semibold text-light-secondary">৳1,540</span></div>
+            </div>
+            <footer>
+              <a href="../borrower-dashboard/BorrowerOverview.html" class="w-full inline-flex items-center justify-center px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-dark-charcoal transition-colors font-label text-label-lg">See comparison</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORTING SECTION 4: Two Portals & About -->
+    <section id="about" class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl">
+        <div class="p-gutter-xl rounded-lg bg-light-primary text-light-on-primary flex flex-col justify-between gap-gutter-lg">
+          <div>
+            <span class="font-label text-label-md text-soft-mint uppercase tracking-wider">Two Portals · One Ledger</span>
+            <h2 class="font-headline text-headline-lg mt-gutter-xs">Explore both sides of the journey.</h2>
+            <p class="font-body text-body-md text-soft-mint mt-gutter-sm">Switch roles at any time. Both portals read and write to the same browser-based demo ledger.</p>
+          </div>
+          <div class="flex flex-wrap gap-gutter-md">
+            <a href="../borrower-dashboard/BorrowerOverview.html" class="px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-soft-mint hover:text-deep-midnight-navy transition-colors">Enter Borrower Demo</a>
+            <a href="../mfi-dashboard/MfiOverview.html" class="px-gutter-lg py-3 rounded border border-soft-mint text-pure-white font-label text-label-lg hover:bg-dark-charcoal transition-colors">Enter MFI / NGO Demo</a>
+          </div>
+        </div>
+
+        <div class="p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+          <div>
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">About Dadon Mukti (দাদন মুক্তি)</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface mt-gutter-xs">A Bangla-first way out of debt confusion.</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">
+              Built for Bangladeshi borrowers navigating informal daily-installment loans. Dadon Mukti turns unclear repayment schedules into transparent numbers, consent-first referrals, and a clear digital passbook.
+            </p>
+          </div>
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              <strong>Demo Disclaimer:</strong> Frontend-only prototype. No backend, no real accounts, and no real money transactions. All figures and partner plans are illustrative sample data.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-primary text-light-on-primary py-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div>
+        <span class="font-headline text-title-lg">DADON MUKTI · দাদন মুক্তি</span>
+        <p class="font-body text-body-sm text-soft-mint mt-1">Frontend-only prototype · Illustrative sample data · No real transactions</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-lg">
+        <a href="#top" class="hover:text-soft-mint">Home</a>
+        <a href="#how-it-works" class="hover:text-soft-mint">How It Works</a>
+        <a href="../borrower-dashboard/BorrowerOverview.html" class="hover:text-soft-mint">Borrower Portal</a>
+        <a href="../mfi-dashboard/MfiOverview.html" class="hover:text-soft-mint">MFI Portal</a>
+        <a href="../auth/LoginRegister.html" class="hover:text-soft-mint">Login / Register</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const sceneBadges = {
+      1: 'Scene 01 · The Burden',
+      2: 'Scene 02 · Know Your Debt',
+      3: 'Scene 03 · Understand Your Risk',
+      4: 'Scene 04 · Find a Fairer Way',
+      5: 'Scene 05 · Rin Khata Passbook',
+      6: 'Scene 06 · Two Portals',
+      7: 'Scene 07 · Financial Clarity'
+    };
+    let currentScene = 1;
+    function activateScene(num) {
+      currentScene = num;
+      for (let i = 1; i <= 7; i++) {
+        const el = document.getElementById('visual-' + i);
+        if (!el) continue;
+        el.classList.toggle('is-active', i === num);
+        el.classList.toggle('is-hidden', i !== num);
+      }
+      const badge = document.getElementById('stage-badge');
+      if (badge) badge.textContent = sceneBadges[num] || '';
+      const dots = document.querySelectorAll('.scene-dot');
+      dots.forEach((d, idx) => {
+        const active = idx + 1 === num;
+        d.className = active
+          ? 'scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary'
+          : 'scene-dot px-2.5 py-1 rounded-full font-label text-label-sm bg-light-surface-container text-light-on-surface-variant';
+      });
+    }
+    function stepScene(delta) {
+      const next = Math.max(1, Math.min(7, currentScene + delta));
+      activateScene(next);
+    }
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const scene = Number(entry.target.getAttribute('data-scene'));
+            if (scene) activateScene(scene);
+          }
+        });
+      }, { rootMargin: '-35% 0px -45% 0px', threshold: 0.1 });
+      document.querySelectorAll('.story-step').forEach((step) => observer.observe(step));
+    }
+    function setLang(lang) {
+      const title = document.getElementById('hero-title');
+      const sub = document.getElementById('hero-subtitle');
+      const enBtn = document.getElementById('lang-en');
+      const bnBtn = document.getElementById('lang-bn');
+      if (lang === 'bn') {
+        title.textContent = 'আপনার ঋণ জানুন। ন্যায্য পথ খুঁজুন।';
+        sub.textContent = 'আপনার বর্তমান ঋণের আসল খরচ বুঝুন, নিরাপদ আর্থিক বিকল্প দেখুন এবং স্বচ্ছভাবে কিস্তি পরিচালনা করুন।';
+        bnBtn.className = 'px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md transition-colors';
+        enBtn.className = 'px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors';
+      } else {
+        title.textContent = 'Know Your Debt. Find a Fairer Way.';
+        sub.textContent = 'Understand your existing loan, discover better financial options, and manage repayments transparently.';
+        enBtn.className = 'px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md transition-colors';
+        bnBtn.className = 'px-2.5 py-1 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-md transition-colors';
+      }
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MFI / NGO Portal — Portfolio Overview | Dadon Mukti</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-midnight-navy': '#101E2D',
+        'warm-ivory': '#F5F2EA',
+        'teal': '#168C83',
+        'soft-mint': '#B8D8CA',
+        'warm-amber': '#E7A75E',
+        'dark-charcoal': '#202B35',
+        'muted-grey': '#7D898D',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#101E2D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D5E4F9',
+        'light-on-primary-container': '#0E1C2B',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B8D8CA',
+        'light-on-secondary-container': '#00201D',
+        'light-tertiary': '#855310',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDF',
+        'light-on-tertiary-container': '#2B1700',
+        'light-surface': '#F5F2EA',
+        'light-surface-dim': '#EAE5D9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F3',
+        'light-surface-container': '#F0ECE2',
+        'light-surface-container-high': '#E6E1D5',
+        'light-on-surface': '#101E2D',
+        'light-on-surface-variant': '#3D494C',
+        'light-outline': '#556064',
+        'light-outline-variant': '#D8E5E9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#B8D8CA',
+        'dark-on-primary': '#00201D',
+        'dark-primary-container': '#243141',
+        'dark-on-primary-container': '#D5E4F9',
+        'dark-secondary': '#56BBB1',
+        'dark-on-secondary': '#00201D',
+        'dark-secondary-container': '#003733',
+        'dark-on-secondary-container': '#90F4E9',
+        'dark-tertiary': '#E7A75E',
+        'dark-on-tertiary': '#2B1700',
+        'dark-tertiary-container': '#482900',
+        'dark-on-tertiary-container': '#FFDDBB',
+        'dark-surface': '#101E2D',
+        'dark-surface-dim': '#0E1C2B',
+        'dark-surface-container-lowest': '#0E1C2B',
+        'dark-surface-container-low': '#162638',
+        'dark-surface-container': '#202B35',
+        'dark-surface-container-high': '#2A3845',
+        'dark-on-surface': '#F5F2EA',
+        'dark-on-surface-variant': '#BCC9CD',
+        'dark-outline': '#879397',
+        'dark-outline-variant': '#3A4859',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#410002',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'scroll-scene': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'scroll-scene': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'scroll-scene': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    body { font-family: "Be Vietnam Pro", "Noto Sans Bengali", sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Persistent MFI Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 bg-light-primary text-light-on-primary flex-col justify-between p-gutter-lg min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-teal text-pure-white flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-sm" class="font-headline text-title-sm leading-none">DADON MUKTI</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-soft-mint mt-0.5">MFI / NGO Portal</span>
+          </div>
+        </a>
+
+        <nav class="flex flex-col gap-1" aria-label="MFI Officer navigation">
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Portfolio Overview</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg">Borrowers</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inbox</span>
+            <span data-design-text-token="label-lg">Referral Leads</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="label-lg">Loan Accounts</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_repeat</span>
+            <span data-design-text-token="label-lg">Installments</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">fact_check</span>
+            <span data-design-text-token="label-lg">Payment Records</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications_active</span>
+            <span data-design-text-token="label-lg">Risk Alerts</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg">Reports</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded text-soft-mint hover:bg-dark-charcoal hover:text-pure-white transition-colors font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md rounded bg-dark-charcoal flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-warm-amber">Shared Demo Ledger</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-soft-mint">Illustrative portfolio data only.</p>
+        <a href="../borrower-dashboard/BorrowerOverview.html" class="mt-gutter-xs font-label text-label-md text-pure-white underline">Switch to Borrower Portal →</a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../homepage/Homepage.html" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface" aria-label="Back to home">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </a>
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Portfolio Overview</h1>
+          <span class="hidden sm:inline-flex px-gutter-sm py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">Illustrative MFI Demo</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDIDSZW-CjiwBCEjfRfs0sJ0TMXwM7Sdyk4uOOFyCerZ2XVeCMJPRWNBjBzleJ4IZey4SHucvjvpSR9APIlUKedNNPnMZSyhmujYfXnjlDFxDva2q1OTAdb5NIwKrmCfdh-Myb0lSOBDZtpxj3WUzTXO1ma0Q8MW0gZbkL_jsFCPwHoVKkf7vudkKzje5DNoHOV_N_2j0zPjmeQSx2vjkQHZHQ-8jvNZHToOHcFocMEmlwHGBZaknNY" alt="MFI Officer" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+            <div class="hidden md:flex flex-col">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface leading-none">Nusrat Jahan</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Bikash MFI · Officer Demo</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-gutter-md md:p-gutter-lg max-w-[1200px] w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- 4 KPI Cards -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Total Borrowers</span>
+              <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">group</span>
+            </header>
+            <div>
+              <p class="font-mono text-mono-lg text-light-on-surface tabular-nums">148</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Sample portfolio</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Active Loans</span>
+              <span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">receipt_long</span>
+            </header>
+            <div>
+              <p class="font-mono text-mono-lg text-light-on-surface tabular-nums">92</p>
+              <p class="font-body text-body-sm text-light-secondary">৳9,45,000 active</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Pending Referrals</span>
+              <span class="material-symbols-outlined text-light-tertiary text-[20px]" aria-hidden="true">inbox</span>
+            </header>
+            <div>
+              <p class="font-mono text-mono-lg text-light-tertiary tabular-nums">14</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Consent-shared leads</p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface-variant">Overdue Installments</span>
+              <span class="material-symbols-outlined text-light-error text-[20px]" aria-hidden="true">schedule</span>
+            </header>
+            <div>
+              <p class="font-mono text-mono-lg text-light-error tabular-nums">6</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Follow-up recommended</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- Monthly Collection Chart & Loan Distribution -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+          <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Monthly Collection (Illustrative)</h2>
+              <span class="font-label text-label-md text-light-secondary">৳2,45,000 avg</span>
+            </div>
+            <div class="grid grid-cols-6 gap-gutter-md items-end h-44 pt-gutter-md border-b border-light-outline-variant pb-gutter-sm">
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-primary rounded-t" style="height: 62%"></div><span class="font-label text-label-sm text-light-on-surface-variant">Jul</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-primary rounded-t" style="height: 70%"></div><span class="font-label text-label-sm text-light-on-surface-variant">Aug</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-primary rounded-t" style="height: 66%"></div><span class="font-label text-label-sm text-light-on-surface-variant">Sep</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary rounded-t" style="height: 82%"></div><span class="font-label text-label-sm text-light-on-surface-variant">Oct</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-light-secondary rounded-t" style="height: 88%"></div><span class="font-label text-label-sm text-light-on-surface-variant">Nov</span></div>
+              <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-teal rounded-t" style="height: 94%"></div><span class="font-label text-label-sm text-light-on-surface">Dec</span></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-title-lg text-light-on-surface">Loan Distribution</h2>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Small Retail &amp; Trade</span><span class="font-mono tabular-nums">45%</span></div><div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-light-secondary rounded-full" style="width: 45%"></div></div></div>
+              <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Tailoring &amp; Crafts</span><span class="font-mono tabular-nums">28%</span></div><div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-light-primary rounded-full" style="width: 28%"></div></div></div>
+              <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Transport &amp; Rickshaw</span><span class="font-mono tabular-nums">17%</span></div><div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-warm-amber rounded-full" style="width: 17%"></div></div></div>
+              <div class="flex flex-col gap-1"><div class="flex justify-between text-body-sm"><span>Agri &amp; Livestock</span><span class="font-mono tabular-nums">10%</span></div><div class="w-full h-2.5 rounded-full bg-light-surface-container"><div class="h-full bg-soft-mint rounded-full" style="width: 10%"></div></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Recent Referral Leads Table -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface">Recent Referral Leads</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Shared only with explicit borrower consent</p>
+            </div>
+            <span class="px-gutter-sm py-1 rounded bg-light-surface-container-low border border-light-outline-variant font-label text-label-md text-light-on-surface-variant">3 New Leads</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th class="px-gutter-md py-2.5 font-label text-label-md text-light-on-surface-variant">Borrower</th>
+                  <th class="px-gutter-md py-2.5 font-label text-label-md text-light-on-surface-variant">Current Loan</th>
+                  <th class="px-gutter-md py-2.5 font-label text-label-md text-light-on-surface-variant">Pressure</th>
+                  <th class="px-gutter-md py-2.5 font-label text-label-md text-light-on-surface-variant">Status</th>
+                  <th class="px-gutter-md py-2.5 font-label text-label-md text-light-on-surface-variant text-right">Action</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant text-body-sm">
+                <tr>
+                  <td class="px-gutter-md py-3 font-medium">Rahim Ahmed</td>
+                  <td class="px-gutter-md py-3 font-mono tabular-nums">৳10,000</td>
+                  <td class="px-gutter-md py-3"><span class="px-2 py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">High</span></td>
+                  <td class="px-gutter-md py-3"><span class="px-2 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">Pending Referral</span></td>
+                  <td class="px-gutter-md py-3 text-right"><button type="button" class="px-3 py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-dark-charcoal">Review</button></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-3 font-medium">Fatema Begum</td>
+                  <td class="px-gutter-md py-3 font-mono tabular-nums">৳15,000</td>
+                  <td class="px-gutter-md py-3"><span class="px-2 py-0.5 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md">Moderate</span></td>
+                  <td class="px-gutter-md py-3"><span class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Due Soon</span></td>
+                  <td class="px-gutter-md py-3 text-right"><button type="button" class="px-3 py-1 rounded border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container">View Account</button></td>
+                </tr>
+                <tr>
+                  <td class="px-gutter-md py-3 font-medium">Kamal Hossain</td>
+                  <td class="px-gutter-md py-3 font-mono tabular-nums">৳8,000</td>
+                  <td class="px-gutter-md py-3"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Low</span></td>
+                  <td class="px-gutter-md py-3"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Paid</span></td>
+                  <td class="px-gutter-md py-3 text-right"><button type="button" class="px-3 py-1 rounded border border-light-outline-variant font-label text-label-md hover:bg-light-surface-container">View Receipt</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

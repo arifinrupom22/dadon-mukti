@@ -1,0 +1,537 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dadon Mukti — The Transformation of Debt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-midnight-navy': '#101E2D',
+        'warm-ivory': '#F5F2EA',
+        'teal': '#168C83',
+        'soft-mint': '#B8D8CA',
+        'warm-amber': '#E7A75E',
+        'dark-charcoal': '#202B35',
+        'muted-grey': '#7D898D',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#101E2D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D5E4F9',
+        'light-on-primary-container': '#0E1C2B',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B8D8CA',
+        'light-on-secondary-container': '#00201D',
+        'light-tertiary': '#855310',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDF',
+        'light-on-tertiary-container': '#2B1700',
+        'light-surface': '#F5F2EA',
+        'light-surface-dim': '#EAE5D9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F3',
+        'light-surface-container': '#F0ECE2',
+        'light-surface-container-high': '#E6E1D5',
+        'light-on-surface': '#101E2D',
+        'light-on-surface-variant': '#3D494C',
+        'light-outline': '#556064',
+        'light-outline-variant': '#D8E5E9',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'dark-primary': '#B8D8CA',
+        'dark-on-primary': '#00201D',
+        'dark-primary-container': '#243141',
+        'dark-on-primary-container': '#D5E4F9',
+        'dark-secondary': '#56BBB1',
+        'dark-on-secondary': '#00201D',
+        'dark-secondary-container': '#003733',
+        'dark-on-secondary-container': '#90F4E9',
+        'dark-tertiary': '#E7A75E',
+        'dark-on-tertiary': '#2B1700',
+        'dark-tertiary-container': '#482900',
+        'dark-on-tertiary-container': '#FFDDBB',
+        'dark-surface': '#101E2D',
+        'dark-surface-dim': '#0E1C2B',
+        'dark-surface-container-lowest': '#0E1C2B',
+        'dark-surface-container-low': '#162638',
+        'dark-surface-container': '#202B35',
+        'dark-surface-container-high': '#2A3845',
+        'dark-on-surface': '#F5F2EA',
+        'dark-on-surface-variant': '#BCC9CD',
+        'dark-outline': '#879397',
+        'dark-outline-variant': '#3A4859',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#410002',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Be Vietnam Pro"', 'sans-serif'],
+        'body': ['"Be Vietnam Pro"', 'sans-serif'],
+        'label': ['"Be Vietnam Pro"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'scroll-scene': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'scroll-scene': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'scroll-scene': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Spline+Sans+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    body { font-family: "Be Vietnam Pro", "Noto Sans Bengali", sans-serif; }
+    .world-3d { perspective: 1400px; transform-style: preserve-3d; }
+    .obj-3d { will-change: transform, opacity; transform-style: preserve-3d; }
+    @media (prefers-reduced-motion: reduce) {
+      .obj-3d, * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-deep-midnight-navy text-pure-white min-h-[1024px] antialiased overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Ultra-Minimal Floating Header -->
+  <header class="fixed top-0 inset-x-0 z-50 px-gutter-xl h-16 flex items-center justify-between pointer-events-none">
+    <a href="#exp-1" class="pointer-events-auto flex items-center gap-gutter-sm">
+      <span class="w-2.5 h-2.5 rounded-full bg-warm-amber" aria-hidden="true"></span>
+      <span id="brand-title" class="font-headline text-title-sm tracking-widest uppercase text-pure-white">DADON MUKTI</span>
+    </a>
+    <div class="pointer-events-auto flex items-center gap-gutter-md">
+      <span id="hud-chapter" class="font-mono text-mono-sm text-warm-amber tabular-nums">01 / 07 · ENTER THE WORLD</span>
+      <a href="../borrower-dashboard/BorrowerOverview.html" class="px-gutter-md py-1.5 rounded border border-dark-outline-variant bg-deep-midnight-navy text-pure-white font-label text-label-md hover:border-warm-amber transition-colors">
+        Debt Reality Check
+      </a>
+    </div>
+  </header>
+
+  <!-- Right-Edge Depth Rail (Optional quick-jump, story advances by normal scrolling) -->
+  <nav class="hidden xl:flex fixed right-6 top-1/2 -translate-y-1/2 z-40 flex-col gap-3" aria-label="Story depth">
+    <a href="#exp-1" class="depth-dot w-2 h-2 rounded-full bg-warm-amber" aria-label="Experience 1"></a>
+    <a href="#exp-2" class="depth-dot w-2 h-2 rounded-full bg-muted-grey" aria-label="Experience 2"></a>
+    <a href="#exp-3" class="depth-dot w-2 h-2 rounded-full bg-muted-grey" aria-label="Experience 3"></a>
+    <a href="#exp-4" class="depth-dot w-2 h-2 rounded-full bg-muted-grey" aria-label="Experience 4"></a>
+    <a href="#exp-5" class="depth-dot w-2 h-2 rounded-full bg-muted-grey" aria-label="Experience 5"></a>
+    <a href="#exp-6" class="depth-dot w-2 h-2 rounded-full bg-muted-grey" aria-label="Experience 6"></a>
+    <a href="#exp-7" class="depth-dot w-2 h-2 rounded-full bg-muted-grey" aria-label="Experience 7"></a>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- 5600PX CONTINUOUS SCROLL TRACK WITH STICKY 3D WORLD STAGE             -->
+  <!-- ===================================================================== -->
+  <div id="scroll-universe" class="relative" style="height: 5600px;">
+
+    <!-- PINNED FULL-SCREEN 3D STAGE -->
+    <div id="pinned-stage" class="sticky top-0 min-h-[1024px] w-full overflow-hidden flex items-center justify-center transition-colors duration-300 bg-deep-midnight-navy" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+      <!-- 3D WORLD CONTAINER -->
+      <div class="world-3d relative w-full max-w-[1280px] min-h-[1024px] mx-auto px-gutter-xl flex items-center justify-center" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+        <!-- PERSISTENT SUBJECT: Desk & Shopkeeper + SVG Debt-Pressure Rings (Hero & Chapter 1 Visualization) -->
+        <div id="world-backdrop" class="obj-3d absolute inset-0 flex items-center justify-center pointer-events-none">
+          <svg class="absolute w-[780px] h-[560px] opacity-35" viewBox="0 0 780 560" fill="none" aria-hidden="true">
+            <circle cx="390" cy="280" r="240" stroke="#E7A75E" stroke-width="1" stroke-dasharray="6 6"></circle>
+            <circle cx="390" cy="280" r="190" stroke="#168C83" stroke-width="1" stroke-opacity="0.6"></circle>
+            <line x1="90" y1="140" x2="310" y2="230" stroke="#E7A75E" stroke-width="1" stroke-dasharray="4 4"></line>
+            <line x1="690" y1="160" x2="470" y2="240" stroke="#E7A75E" stroke-width="1" stroke-dasharray="4 4"></line>
+            <line x1="670" y1="410" x2="460" y2="330" stroke="#168C83" stroke-width="1" stroke-dasharray="4 4"></line>
+          </svg>
+          <div class="relative w-[640px] h-[440px] rounded-xl overflow-hidden border border-dark-outline-variant shadow-2xl">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9gT1LbPrlsJt036XwW8W1ZhHgdAPw9SgMAt3QitPJBAT8g23MYTnqeWPL9df7HJRseBN50zMfXArbZGDjGyy49LYe34c8Xsvs_72mIW8RntgMVfgnP4BT2Cvlc7TDqomc06h7ga-VEw20Ri-RrUfvKoJDG1tEeBxLvhKVwtbTz37xeLznUyXXxdtf4d-i44TjBn0eFmMKyvv6Baum-YQCKzrzLWdnP5LBahB-X8B9rO_kqhB2Fn37vdVneYrWUYoTXJ2YEQ" alt="Bangladeshi small business owner at desk with loan papers" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-deep-midnight-navy opacity-25"></div>
+          </div>
+        </div>
+
+        <!-- PERSISTENT 3D OBJECTS: The Loan Papers / Slips -->
+        <div id="paper-1" class="obj-3d absolute w-56 p-gutter-md rounded bg-dark-surface-container border border-dark-outline-variant shadow-xl pointer-events-none" style="transform: translate3d(-340px, -150px, 80px) rotateZ(-11deg) rotateY(14deg);">
+          <span class="font-label text-label-sm text-soft-mint block">Handwritten Note</span>
+          <span class="font-mono text-mono-lg text-pure-white tabular-nums">৳10,000</span>
+        </div>
+
+        <div id="paper-2" class="obj-3d absolute w-60 p-gutter-md rounded bg-dark-surface-container border border-warm-amber shadow-xl pointer-events-none" style="transform: translate3d(320px, -120px, 120px) rotateZ(9deg) rotateY(-16deg);">
+          <span class="font-label text-label-sm text-warm-amber block">Repayment Slip</span>
+          <span class="font-mono text-mono-lg text-warm-amber tabular-nums">৳200 × 60 days</span>
+        </div>
+
+        <div id="paper-3" class="obj-3d absolute w-52 p-gutter-md rounded bg-dark-surface-container border border-dark-outline-variant shadow-xl pointer-events-none" style="transform: translate3d(120px, -225px, 60px) rotateZ(7deg) rotateY(10deg);">
+          <span class="font-label text-label-sm text-soft-mint block">Total Paid Back?</span>
+          <span class="font-mono text-mono-lg text-pure-white tabular-nums">৳12,000</span>
+        </div>
+
+        <div id="paper-4" class="obj-3d absolute w-56 p-gutter-md rounded bg-dark-surface-container border border-dark-outline-variant shadow-xl pointer-events-none" style="transform: translate3d(330px, 145px, 90px) rotateZ(-8deg) rotateY(-12deg);">
+          <span class="font-label text-label-sm text-warm-amber block">Hidden Extra Cost</span>
+          <span class="font-mono text-mono-lg text-warm-amber tabular-nums">+৳2,000</span>
+        </div>
+
+        <!-- EXPERIENCE 03 (CHAPTER 2) OVERLAY: Large Central Financial Equation + Proportional Cost Visualization -->
+        <div id="layer-equation" class="obj-3d invisible absolute inset-x-gutter-xl max-w-4xl mx-auto pointer-events-none opacity-0" style="transform: translate3d(0, 30px, 0) scale(0.92);">
+          <div class="p-gutter-xl rounded-xl bg-dark-surface-container-low border border-dark-outline-variant shadow-2xl flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-3 gap-gutter-lg items-center text-center">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-soft-mint uppercase tracking-wider">Amount Borrowed</span>
+                <span class="font-mono text-display-md text-pure-white tabular-nums">৳10,000</span>
+              </div>
+              <div class="flex flex-col gap-1 border-x border-dark-outline-variant px-gutter-md">
+                <span class="font-label text-label-md text-soft-mint uppercase tracking-wider">Total Repayment</span>
+                <span class="font-mono text-display-md text-pure-white tabular-nums">৳12,000</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-warm-amber uppercase tracking-wider">Additional Cost</span>
+                <span class="font-mono text-display-md text-warm-amber tabular-nums">+৳2,000</span>
+              </div>
+            </div>
+            <!-- Chapter 2 Proportional SVG Bar Visualization -->
+            <div class="border-t border-dark-outline-variant pt-gutter-md flex flex-col gap-2">
+              <div class="flex justify-between font-label text-label-sm text-soft-mint">
+                <span>Principal (83.3%) · ৳10,000</span>
+                <span class="text-warm-amber">Extra Cost (16.7% in 60d · 122% / yr) · +৳2,000</span>
+              </div>
+              <svg class="w-full h-5 rounded-full overflow-hidden" viewBox="0 0 600 20" preserveAspectRatio="none" aria-label="Principal vs Extra Cost breakdown">
+                <rect x="0" y="0" width="500" height="20" fill="#168C83"></rect>
+                <rect x="500" y="0" width="100" height="20" fill="#E7A75E"></rect>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE 04 OVERLAY: Dimensional Financial Pressure System -->
+        <div id="layer-pressure" class="obj-3d invisible absolute inset-x-gutter-xl max-w-3xl mx-auto pointer-events-none opacity-0" style="transform: translate3d(0, 30px, 0) scale(0.92);">
+          <div class="p-gutter-xl rounded-xl bg-dark-surface-container border border-dark-outline-variant shadow-2xl flex flex-col gap-gutter-md">
+            <div class="flex justify-between items-center">
+              <span class="font-headline text-title-lg text-pure-white">Monthly Income vs. Repayment Weight</span>
+              <span class="px-gutter-sm py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md">High Pressure</span>
+            </div>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex justify-between text-body-sm"><span class="text-soft-mint">Income Entering</span><span class="font-mono tabular-nums text-pure-white">৳18,000</span></div>
+              <div class="w-full h-4 rounded-full bg-dark-surface-container-lowest overflow-hidden"><div class="h-full bg-teal rounded-full" style="width: 100%"></div></div>
+              <div class="flex justify-between text-body-sm mt-1"><span class="text-soft-mint">Essential Expenses</span><span class="font-mono tabular-nums text-pure-white">৳11,500</span></div>
+              <div class="w-full h-4 rounded-full bg-dark-surface-container-lowest overflow-hidden"><div class="h-full bg-soft-mint rounded-full" style="width: 64%"></div></div>
+              <div class="flex justify-between text-body-sm mt-1"><span class="text-warm-amber">Loan Installments</span><span class="font-mono tabular-nums text-warm-amber">৳6,000</span></div>
+              <div class="w-full h-4 rounded-full bg-dark-surface-container-lowest overflow-hidden"><div class="h-full bg-warm-amber rounded-full" style="width: 33%"></div></div>
+            </div>
+            <div class="border-t border-dark-outline-variant pt-gutter-sm flex justify-between items-baseline">
+              <span class="font-label text-label-md text-soft-mint">Remaining Balance</span>
+              <span class="font-mono text-mono-lg text-warm-amber tabular-nums">৳500</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE 05 OVERLAY: Two Connected Paths -->
+        <div id="layer-paths" class="obj-3d invisible absolute inset-x-gutter-xl max-w-4xl mx-auto pointer-events-none opacity-0" style="transform: translate3d(0, 30px, 0) scale(0.92);">
+          <div class="grid grid-cols-2 gap-gutter-xl">
+            <div class="p-gutter-xl rounded-xl bg-dark-surface-container border border-dark-outline-variant shadow-2xl flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md text-warm-amber uppercase tracking-wider">Path A · Existing Loan</span>
+              <span class="font-mono text-display-md text-pure-white tabular-nums">৳12,000</span>
+              <p class="font-body text-body-sm text-soft-mint">৳2,000 extra cost · Daily ৳200 · No formal record</p>
+            </div>
+            <div class="p-gutter-xl rounded-xl bg-light-secondary-container text-light-on-secondary-container border border-teal shadow-2xl flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md uppercase tracking-wider">Path B · Illustrative MFI / NGO</span>
+              <span class="font-mono text-display-md tabular-nums">৳11,000</span>
+              <p class="font-body text-body-sm">৳1,000 illustrative difference · Structured schedule · Subject to eligibility</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCE 06 & 07 OVERLAY: Organized Rin Khata & Final Clarity Trajectory Visualization -->
+        <div id="layer-ledger" class="obj-3d invisible absolute inset-x-gutter-xl max-w-4xl mx-auto pointer-events-none opacity-0" style="transform: translate3d(0, 30px, 0) scale(0.92);">
+          <div class="p-gutter-xl rounded-xl bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-2xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Rin Khata · Digital Loan Passbook</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Rahim Ahmed · Illustrative Workspace</h3>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <svg class="w-10 h-10" viewBox="0 0 40 40" aria-hidden="true">
+                  <circle cx="20" cy="20" r="16" fill="none" stroke="#E6E1D5" stroke-width="4"></circle>
+                  <circle cx="20" cy="20" r="16" fill="none" stroke="#168C83" stroke-width="4" stroke-dasharray="100.5" stroke-dashoffset="50" transform="rotate(-90 20 20)"></circle>
+                </svg>
+                <span class="px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">50% Repaid</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-gutter-md">
+              <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant block">Total Borrowed</span>
+                <span class="font-mono text-mono-lg tabular-nums">৳11,000</span>
+              </div>
+              <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant block">Total Paid</span>
+                <span class="font-mono text-mono-lg text-light-secondary tabular-nums">৳5,500</span>
+              </div>
+              <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant block">Remaining Balance</span>
+                <span class="font-mono text-mono-lg tabular-nums">৳5,500</span>
+              </div>
+            </div>
+            <!-- End-of-Page Clarity Trajectory Chart -->
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">Debt Reduction Trajectory</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Balance decreasing steadily toward ৳0</span>
+              </div>
+              <svg class="w-48 h-12" viewBox="0 0 200 48" fill="none" aria-label="Debt reduction curve">
+                <path d="M4 8 L52 16 L100 24 L148 34 L196 44" stroke="#168C83" stroke-width="3" stroke-linecap="round"></path>
+                <circle cx="4" cy="8" r="4" fill="#101E2D"></circle>
+                <circle cx="100" cy="24" r="4" fill="#168C83"></circle>
+                <circle cx="196" cy="44" r="4" fill="#B8D8CA" stroke="#168C83" stroke-width="2"></circle>
+              </svg>
+            </div>
+            <div class="rounded border border-light-outline-variant overflow-hidden">
+              <table class="w-full text-left border-collapse text-body-sm">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant">Payment History</th>
+                    <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant">Date</th>
+                    <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant text-right">Amount</th>
+                    <th class="px-gutter-md py-2 font-label text-label-md text-light-on-surface-variant">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr><td class="px-gutter-md py-2.5">Installment #01</td><td class="px-gutter-md py-2.5 text-light-on-surface-variant">12 Nov 2026</td><td class="px-gutter-md py-2.5 text-right font-mono tabular-nums">৳2,750</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Paid</span></td></tr>
+                  <tr><td class="px-gutter-md py-2.5">Installment #02</td><td class="px-gutter-md py-2.5 text-light-on-surface-variant">26 Nov 2026</td><td class="px-gutter-md py-2.5 text-right font-mono tabular-nums">৳2,750</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Paid</span></td></tr>
+                  <tr><td class="px-gutter-md py-2.5">Upcoming #03</td><td class="px-gutter-md py-2.5 text-light-on-surface-variant">10 Dec 2026</td><td class="px-gutter-md py-2.5 text-right font-mono tabular-nums">৳2,750</td><td class="px-gutter-md py-2.5"><span class="px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Upcoming</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ASYMMETRIC EDITORIAL ANNOTATIONS (One active per Experience) -->
+        <!-- Annotation 01: Hero -->
+        <div id="note-1" class="obj-3d absolute left-gutter-xl bottom-14 max-w-xl z-20">
+          <span class="font-mono text-mono-sm text-warm-amber uppercase tracking-widest block mb-2">Experience 01 · Enter The World</span>
+          <h1 class="font-headline text-display-lg text-pure-white text-balance">Debt Shouldn&#39;t Keep You in the Dark.</h1>
+          <p class="font-body text-body-lg text-soft-mint mt-3">Understand your debt. Discover your financial options. Take control.</p>
+          <div class="mt-6 flex items-center gap-gutter-lg">
+            <a href="#exp-2" class="px-gutter-lg py-3 rounded bg-warm-amber text-deep-midnight-navy font-label text-label-lg hover:bg-soft-mint transition-colors">EXPLORE THE STORY ↓</a>
+          </div>
+        </div>
+
+        <!-- Annotation 02: The Scattered World -->
+        <div id="note-2" class="obj-3d absolute left-gutter-xl top-28 max-w-md z-20 opacity-0 pointer-events-none">
+          <span class="font-mono text-mono-sm text-warm-amber uppercase tracking-widest block mb-2">Experience 02 · The Scattered World</span>
+          <h2 class="font-headline text-headline-lg text-pure-white text-balance">Every Loan Has a Story.</h2>
+          <p class="font-body text-body-lg text-soft-mint mt-2">But Do You Know What It Really Costs?</p>
+        </div>
+
+        <!-- Annotation 03: The Revelation -->
+        <div id="note-3" class="obj-3d absolute left-gutter-xl top-24 max-w-lg z-20 opacity-0 pointer-events-none">
+          <span class="font-mono text-mono-sm text-warm-amber uppercase tracking-widest block mb-2">Experience 03 · The Revelation</span>
+          <h2 class="font-headline text-headline-lg text-pure-white text-balance">See Beyond the Amount You Borrow.</h2>
+        </div>
+
+        <!-- Annotation 04: The Pressure -->
+        <div id="note-4" class="obj-3d absolute left-gutter-xl top-24 max-w-lg z-20 opacity-0 pointer-events-none">
+          <span class="font-mono text-mono-sm text-warm-amber uppercase tracking-widest block mb-2">Experience 04 · The Pressure</span>
+          <h2 class="font-headline text-headline-lg text-pure-white text-balance">Can Your Income Carry the Weight?</h2>
+        </div>
+
+        <!-- Annotation 05: The Alternative -->
+        <div id="note-5" class="obj-3d absolute left-gutter-xl top-24 max-w-lg z-20 opacity-0 pointer-events-none">
+          <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-widest block mb-2">Experience 05 · The Alternative</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance">A Better-Informed Decision Starts Here.</h2>
+        </div>
+
+        <!-- Annotation 06: The Transformation -->
+        <div id="note-6" class="obj-3d absolute left-gutter-xl top-20 max-w-lg z-20 opacity-0 pointer-events-none">
+          <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-widest block mb-2">Experience 06 · The Transformation</span>
+          <h2 class="font-headline text-headline-lg text-light-on-surface text-balance">From Confusion to Clarity.</h2>
+        </div>
+
+        <!-- Annotation 07: The Final Frame -->
+        <div id="note-7" class="obj-3d absolute left-gutter-xl bottom-12 max-w-xl z-20 opacity-0 pointer-events-none">
+          <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-widest block mb-2">Experience 07 · The Final Frame</span>
+          <h2 class="font-headline text-display-md text-light-on-surface text-balance">Your Debt Doesn&#39;t Define Your Future.</h2>
+          <div class="mt-5">
+            <a href="../borrower-dashboard/BorrowerOverview.html" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-dark-charcoal transition-colors">
+              <span>START YOUR DEBT REALITY CHECK</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Invisible Scroll Anchors for the 7 800px Chapters -->
+    <div id="exp-1" class="absolute top-0 h-[800px] w-px" aria-hidden="true"></div>
+    <div id="exp-2" class="absolute top-[800px] h-[800px] w-px" aria-hidden="true"></div>
+    <div id="exp-3" class="absolute top-[1600px] h-[800px] w-px" aria-hidden="true"></div>
+    <div id="exp-4" class="absolute top-[2400px] h-[800px] w-px" aria-hidden="true"></div>
+    <div id="exp-5" class="absolute top-[3200px] h-[800px] w-px" aria-hidden="true"></div>
+    <div id="exp-6" class="absolute top-[4000px] h-[800px] w-px" aria-hidden="true"></div>
+    <div id="exp-7" class="absolute top-[4800px] h-[800px] w-px" aria-hidden="true"></div>
+  </div>
+
+  <script>
+    const stage = document.getElementById('pinned-stage');
+    const brandTitle = document.getElementById('brand-title');
+    const hudChapter = document.getElementById('hud-chapter');
+    const backdrop = document.getElementById('world-backdrop');
+    const papers = [
+      document.getElementById('paper-1'),
+      document.getElementById('paper-2'),
+      document.getElementById('paper-3'),
+      document.getElementById('paper-4')
+    ];
+    const layerEq = document.getElementById('layer-equation');
+    const layerPressure = document.getElementById('layer-pressure');
+    const layerPaths = document.getElementById('layer-paths');
+    const layerLedger = document.getElementById('layer-ledger');
+    const notes = [1, 2, 3, 4, 5, 6, 7].map((i) => document.getElementById('note-' + i));
+    const dots = document.querySelectorAll('.depth-dot');
+
+    const chapterTitles = [
+      '01 / 07 · ENTER THE WORLD',
+      '02 / 07 · THE SCATTERED WORLD',
+      '03 / 07 · THE REVELATION',
+      '04 / 07 · THE PRESSURE',
+      '05 / 07 · THE ALTERNATIVE',
+      '06 / 07 · THE TRANSFORMATION',
+      '07 / 07 · THE FINAL FRAME'
+    ];
+
+    function clamp(v, min, max) { return Math.max(min, Math.min(max, v)); }
+    function lerp(a, b, t) { return a + (b - a) * clamp(t, 0, 1); }
+
+    function updateWorld() {
+      const maxScroll = document.getElementById('scroll-universe').offsetHeight - window.innerHeight;
+      const p = maxScroll > 0 ? clamp(window.scrollY / maxScroll, 0, 1) : 0;
+      const chIdx = Math.min(6, Math.floor(p * 7));
+
+      hudChapter.textContent = chapterTitles[chIdx];
+      dots.forEach((d, idx) => {
+        d.className = idx === chIdx
+          ? 'depth-dot w-2.5 h-2.5 rounded-full bg-warm-amber'
+          : 'depth-dot w-2 h-2 rounded-full bg-muted-grey opacity-60';
+      });
+
+      // Continuous background shift from Deep Midnight Navy (#101E2D) to Warm Ivory (#F5F2EA) around p=0.58..0.72
+      const isLight = p >= 0.6;
+      stage.classList.toggle('bg-deep-midnight-navy', !isLight);
+      stage.classList.toggle('bg-light-surface', isLight);
+      brandTitle.classList.toggle('text-pure-white', !isLight);
+      brandTitle.classList.toggle('text-light-on-surface', isLight);
+
+      // Camera zoom on desk backdrop: Exp 1 (1.0) -> Exp 2 (1.22) -> Exp 3-6 (0.95 faded) -> Exp 7 (0.85 clear)
+      const zoom = p < 0.2 ? lerp(1.0, 1.22, p / 0.2) : lerp(1.22, 0.9, (p - 0.2) / 0.8);
+      const backOp = p < 0.25 ? 1 : (p < 0.85 ? lerp(1, 0.14, (p - 0.25) / 0.2) : lerp(0.14, 0.35, (p - 0.85) / 0.15));
+      backdrop.style.transform = `scale(${zoom.toFixed(3)})`;
+      backdrop.style.opacity = backOp.toFixed(3);
+
+      // 3D Papers: scatter in Exp 1 -> focus in Exp 2 -> converge & fade into Equation in Exp 3
+      const paperFade = p < 0.28 ? 1 : clamp(1 - (p - 0.28) / 0.12, 0, 1);
+      const tAlign = clamp((p - 0.14) / 0.2, 0, 1);
+      papers[0].style.opacity = paperFade;
+      papers[0].style.transform = `translate3d(${lerp(-340, -180, tAlign)}px, ${lerp(-150, -30, tAlign)}px, ${lerp(80, 140, tAlign)}px) rotateZ(${lerp(-11, 0, tAlign)}deg)`;
+      papers[1].style.opacity = paperFade;
+      papers[1].style.transform = `translate3d(${lerp(320, 120, tAlign)}px, ${lerp(-120, 10, tAlign)}px, ${lerp(120, 190, tAlign)}px) rotateZ(${lerp(9, 0, tAlign)}deg)`;
+      papers[2].style.opacity = paperFade;
+      papers[2].style.transform = `translate3d(${lerp(120, -90, tAlign)}px, ${lerp(-225, 70, tAlign)}px, ${lerp(60, 110, tAlign)}px) rotateZ(${lerp(7, 0, tAlign)}deg)`;
+      papers[3].style.opacity = paperFade;
+      papers[3].style.transform = `translate3d(${lerp(330, 190, tAlign)}px, ${lerp(145, 70, tAlign)}px, ${lerp(90, 130, tAlign)}px) rotateZ(${lerp(-8, 0, tAlign)}deg)`;
+
+      // Morphing central layers across p = 0..1
+      function setLayer(el, start, peak, end) {
+        let op = 0;
+        if (p >= start && p <= end) {
+          op = p < peak ? (p - start) / (peak - start) : 1 - (p - peak) / (end - peak);
+        }
+        op = clamp(op * 1.4, 0, 1);
+        el.style.visibility = op > 0.01 ? 'visible' : 'hidden';
+        el.style.opacity = op.toFixed(3);
+        el.style.transform = `translate3d(0, ${lerp(24, 0, op)}px, 0) scale(${lerp(0.94, 1, op)})`;
+      }
+
+      setLayer(layerEq, 0.25, 0.36, 0.48);
+      setLayer(layerPressure, 0.42, 0.52, 0.64);
+      setLayer(layerPaths, 0.57, 0.68, 0.79);
+
+      // Ledger stays visible through Exp 6 & 7
+      const ledgerOp = p < 0.72 ? 0 : clamp((p - 0.72) / 0.1, 0, 1);
+      layerLedger.style.visibility = ledgerOp > 0.01 ? 'visible' : 'hidden';
+      layerLedger.style.opacity = ledgerOp.toFixed(3);
+      layerLedger.style.transform = `translate3d(0, ${lerp(24, p > 0.88 ? -20 : 0, ledgerOp)}px, 0) scale(${p > 0.88 ? 0.94 : lerp(0.94, 1, ledgerOp)})`;
+
+      // Editorial Annotations
+      notes.forEach((n, idx) => {
+        const active = idx === chIdx;
+        n.style.opacity = active ? '1' : '0';
+        n.style.pointerEvents = active ? 'auto' : 'none';
+      });
+    }
+
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(() => {
+          updateWorld();
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
+    updateWorld();
+  </script>
+
+
+</body></html>

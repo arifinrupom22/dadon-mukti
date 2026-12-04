@@ -1,0 +1,118 @@
+<div align="center">
+  <img src="assets/logo.jpg" alt="Dadon Mukti logo" width="180" />
+
+  <h1>Dadon Mukti</h1>
+
+  <p><strong>Freedom from informal debt.</strong><br />Know the real cost of your loan. Find a fairer one.</p>
+
+  <p>
+    <a href="https://dadon-mukti.vercel.app"><strong>🌐 Live Demo</strong></a>
+    &nbsp;·&nbsp;
+    <a href="Dadon_Mukti_Pitch_Deck.pdf">Pitch Deck</a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Aethermind-2026-7c3aed" alt="Aethermind 2026" />
+    <img src="https://img.shields.io/badge/Challenge-Fintech%20%26%20Financial%20Inclusion-0f766e" alt="Fintech and Financial Inclusion" />
+    <img src="https://img.shields.io/badge/Interface-English%20%2B%20Bangla-2563eb" alt="English and Bangla interface" />
+    <img src="https://img.shields.io/badge/Prototype-Frontend%20Demo-f59e0b" alt="Frontend demo" />
+  </p>
+
+  <p><strong>Team QUO_RUM</strong><br />Arifin Rupom · Biprojit Saha · Protiva Datta</p>
+</div>
+
+---
+
+## The idea
+
+Informal loans—known locally as **mohajon** or **dadon** loans—can be difficult to evaluate. Daily payments and other conditions may hide what a borrower will repay in total. Dadon Mukti is a free, Bangla-first concept that makes those costs easier to understand and helps borrowers explore more transparent options.
+
+The goal is simple: **help borrowers understand their current loan before deciding what to do next.**
+
+## Try the demo
+
+**[Open Dadon Mukti](https://dadon-mukti.vercel.app)**
+
+| Demo role | Username | Password |
+| --- | --- | --- |
+| Borrower | `borrower` | `demo123` |
+| MFI officer | `mfi` | `demo123` |
+
+You can also use the demo sign-in buttons. The role switcher lets you explore both sides of the sample borrower-to-MFI journey.
+
+## How it works
+
+1. **Enter loan details** — add the amount borrowed, total repayment, and loan duration.
+2. **See the cost clearly** — review the total repayment, extra cost, and illustrative annualized rates.
+3. **Understand repayment pressure** — see a sample assessment based on installment size and income.
+4. **Explore alternatives** — compare illustrative MFI options and estimated savings.
+5. **Keep a shared record** — follow installments in Rin Khata and view sample PDF receipts.
+6. **Explore the MFI view** — review borrower records, referrals, installments, payments, alerts, and reports.
+
+The home page introduces the problem through a scroll-driven story, from scattered loan details to a clearer repayment ledger. English and বাংলা are both available.
+
+## Why it matters
+
+The pitch focuses on street vendors, small shopkeepers, and rickshaw pullers who may rely on informal credit, alongside MFIs and NGOs that can offer formal alternatives. It describes a borrower-first service: free for borrowers, with referrals made only when a borrower chooses to share their details.
+
+The proposed business model serves MFI and NGO branch managers through branch subscriptions and a possible referral fee for a successfully disbursed refinanced loan. The example amounts in the pitch are assumptions for discussion, not established pricing or revenue.
+
+### Sustainable Development Goals
+
+- **SDG 8, Target 8.10** — improve access to financial services.
+- **SDG 1, Target 1.4** — support equal rights to economic resources and access to financial services, including microfinance.
+
+The pitch proposes tracking outcomes such as borrowers moved to formal loans, estimated interest saved, referral-to-disbursement rate, and active Rin Khata branches.
+
+## Current prototype and proposed system
+
+The deployed demo is a **static frontend prototype** built with HTML, CSS, and vanilla JavaScript. It demonstrates the user flow with sample data; it does not connect to a backend or provide real credit decisions. The repayment and risk displays are illustrative demo logic, not an operating AI model.
+
+The pitch deck describes a future system architecture: a React client, FastAPI backend, PostgreSQL data store, deterministic loan-cost calculations, a scikit-learn risk model, MFI matching, and a digital ledger. These are proposed product components and are not part of this current frontend demo.
+
+| Area | In this demo |
+| --- | --- |
+| Interface | Static HTML, CSS, and vanilla JavaScript |
+| Story animation | GSAP and ScrollTrigger, included locally |
+| Sample data | Browser `localStorage` under `dadonMukti.v1` |
+| Deployment | Vercel |
+| Backend, database, and product AI | Not connected in this frontend prototype |
+
+## AI use in the pitch video
+
+The hackathon pitch video was made with AI-assisted tools. The tools used were:
+
+| Production step | Tool |
+| --- | --- |
+| Video generation | Claude |
+| Script writing | Claude |
+| Voice generation | Google AI Studio |
+| Final video editing and merging | CapCut |
+
+The video itself should also carry a clear AI-generated label or watermark, as required by the Aethermind rulebook.
+
+## Project structure
+
+| File or folder | What it contains |
+| --- | --- |
+| [`index.html`](./index.html) | Landing page, story, sign-in and registration, borrower portal, and MFI portal |
+| [`style.css`](./style.css) | Main visual system, responsive layouts, and charts |
+| [`story.css`](./story.css) · [`story.js`](./story.js) | Scroll story, chapter animation, and reduced-motion fallback |
+| [`motion.css`](./motion.css) · [`motion.js`](./motion.js) | Interface motion effects |
+| [`script.js`](./script.js) | Language strings, navigation, demo state, calculations, rendering, and PDF receipts |
+| [`assets/`](./assets) | Dadon Mukti logo, brand artwork, and local animation dependencies |
+| [`Dadon_Mukti_Pitch_Deck.pdf`](./Dadon_Mukti_Pitch_Deck.pdf) | Seven-slide Aethermind pitch deck |
+
+## Demo data and privacy
+
+- Sign-in is a local demo role check, not real authentication.
+- Demo records stay in this browser's `localStorage`; the prototype does not submit them to a server.
+- Registration creates a demo borrower profile in this browser and replaces the seeded sample borrower.
+- Choose **Reset demo data** in Settings to restore the sample records, or clear the site's browser data to remove them.
+- No real money moves through the demo. Never enter real financial or personal information.
+
+## Notes
+
+All loan amounts, rates, partner names, savings estimates, and records shown in the demo are illustrative placeholders. This prototype is for demonstration only; it is not a loan offer, financial advice, or a regulated comparison of financial products. Real MFI terms can include fees, savings requirements, and eligibility checks that are not modeled here.
+
+The Aethermind 2026 Round 1 guidelines call for a public pitch deck, a public or unlisted video pitch of up to three minutes, a public code repository, and a publicly deployed frontend mockup. They also ask teams to disclose AI and third-party tool use in the repository README. This README includes the AI tools used to produce the pitch video; the product AI described in the pitch remains a proposal, not a feature of this prototype. See the [official Aethermind rulebook](https://media.aethermind.bracucc.org/Aethermind%202026%20Official%20Rulebook.pdf) for the full requirements.

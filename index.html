@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dadon Mukti — Know Your Debt. Find a Fairer Way.</title>
+<meta name="description" content="Dadon Mukti is a Bangla-first financial inclusion prototype that turns a confusing informal loan into a clear picture — told as a cinematic, scroll-driven story. Understand the real cost, assess repayment risk and compare fairer MFI/NGO paths." />
+<meta name="theme-color" content="#101E2D" />
+<link rel="icon" href="assets/logo-mark.png" type="image/png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="motion.css" />
+<link rel="stylesheet" href="story.css" />
+</head>
+<body>
+
+<!-- ============ ICON SPRITE ============ -->
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M17 7h4v4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5V5a2 2 0 0 1 2-2h14v14H6.5A2.5 2.5 0 0 0 4 19.5z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+  <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M12 20V10M18 20V4M6 20v-4"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4M3 5v14a2 2 0 0 0 2 2h16v-5M18 12a2 2 0 0 0 0 4h4v-4z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9.5 13.9 11.4 12 16l-1.9-4.6L5.5 9.5l4.6-1.9zM18.5 16.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.3-4.3"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M18 2H6v20l3-2 3 2 3-2 3 2zM9 7h6M9 11h6M9 15h4"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M12 3a4 4 0 0 0-4 4v4h8V7a4 4 0 0 0-4-4z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></symbol>
+  <symbol id="i-percent" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-5M12 8h.01"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7M5 10v10M19 10v10M9 20v-6h6v6M3 21h18"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+</svg>
+
+<!-- ============ LANDING NAV ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="container nav-inner">
+    <a class="brand" href="#/home" data-route="home" aria-label="Dadon Mukti home">
+      <img src="assets/logo-mark.png" alt="" width="38" height="38" />
+      <span class="brand-text">
+        <strong>DADON MUKTI</strong>
+        <small data-i18n="brand.tag">Know Your Debt</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#/home" data-scroll="top" data-i18n="nav.home">Home</a>
+      <a href="#cinema" data-scroll="#cinema" data-i18n="nav.story">The Story</a>
+      <a href="#how" data-scroll="#how" data-i18n="nav.how">How It Works</a>
+      <a href="#/borrower/calculator" data-route="borrower/calculator" data-i18n="nav.calculator">Loan Calculator</a>
+      <a href="#partners" data-scroll="#partners" data-i18n="nav.partners">MFI Partners</a>
+      <a href="#about" data-scroll="#about" data-i18n="nav.about">About</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="bn">বাংলা</button>
+      </div>
+      <a class="btn btn-primary btn-sm nav-login" href="#/login" data-route="login" data-i18n-aria="nav.login">
+        <span data-i18n="nav.login">Login / Register</span>
+        <svg class="ic ic-sm"><use href="#i-arrow"></use></svg>
+      </a>
+      <button class="icon-btn nav-burger" id="navToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <svg class="ic"><use href="#i-menu"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="app-root">
+
+  <!-- ============================================================= -->
+  <!-- LANDING                                                       -->
+  <!-- ============================================================= -->
+  <div class="view" id="view-home">
+
+    <!-- ============================================================= -->
+    <!-- CINEMATIC STORY — one pinned stage, seven chapters             -->
+    <!-- ============================================================= -->
+    <section class="cinema" id="cinema" aria-label="Dadon Mukti — from financial chaos to financial clarity">
+      <div class="cinema-viewport" id="cinemaViewport">
+
+        <div class="cine-bg" aria-hidden="true">
+          <span class="cine-glow cine-glow-a"></span>
+          <span class="cine-glow cine-glow-b"></span>
+          <span class="cine-rule"></span>
+          <span class="cine-grain"></span>
+        </div>
+        <div class="warm-wash" id="warmWash" aria-hidden="true"></div>
+
+        <div class="cine-top" aria-hidden="true">
+          <span class="cine-eyebrow" data-i18n="story.eyebrow">One informal loan · a cinematic walkthrough</span>
+          <span class="cine-rail"><span class="cine-rail-fill" id="cineRailFill"></span></span>
+          <span class="cine-count" id="cineCount">00 / 06</span>
+        </div>
+
+        <nav class="cine-chapters" id="cineChapters" aria-label="Story chapters">
+          <button class="cine-dot" type="button" data-chapter="0"><span data-i18n="story.nav.prologue">Prologue</span><i></i></button>
+          <button class="cine-dot" type="button" data-chapter="1"><span data-i18n="story.nav.chaos">The Chaos</span><i></i></button>
+          <button class="cine-dot" type="button" data-chapter="2"><span data-i18n="story.nav.cost">The Real Cost</span><i></i></button>
+          <button class="cine-dot" type="button" data-chapter="3"><span data-i18n="story.nav.pressure">The Pressure</span><i></i></button>
+          <button class="cine-dot" type="button" data-chapter="4"><span data-i18n="story.nav.path">A Different Path</span><i></i></button>
+          <button class="cine-dot" type="button" data-chapter="5"><span data-i18n="story.nav.rinkhata">Rin Khata</span><i></i></button>
+          <button class="cine-dot" type="button" data-chapter="6"><span data-i18n="story.nav.clarity">Clarity</span><i></i></button>
+        </nav>
+
+        <!-- ---------- Prologue ---------- -->
+        <div class="cine-hero" id="cineHero">
+          <span class="cine-kicker" data-i18n="story.kicker">Aethermind 2026 · Microfinance &amp; Financial Inclusion</span>
+          <h1 class="cine-title">
+            <span class="line"><span data-i18n="story.hero.line1">Debt Shouldn't</span></span>
+            <span class="line"><span data-i18n-html="story.hero.line2">Keep You in the <em>Dark.</em></span></span>
+          </h1>
+          <p class="cine-sub" data-i18n="story.hero.sub">Understand your debt. Discover your financial options. Take control.</p>
+          <div class="cine-cta">
+            <button class="cine-btn" type="button" data-story-go="1">
+              <span data-i18n="story.hero.cta">Explore Your Debt</span>
+              <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+            <a class="cine-btn-ghost" href="#/login" data-route="login">
+              <span data-i18n="story.hero.cta2">Open the live demo</span>
+            </a>
+          </div>
+          <button class="cine-scrollcue" type="button" data-story-go="1" aria-label="Scroll to the story">
+            <span aria-hidden="true"></span>
+            <span data-i18n="story.scroll">Scroll to discover</span>
+          </button>
+        </div>
+
+        <!-- ---------- The stage: desk, papers, evolving workspace ---------- -->
+        <div class="cine-camera" id="cineCamera">
+          <div class="cine-stage" id="cineStage">
+
+            <div class="desk" id="desk">
+              <div class="desk-parallax" id="deskParallax">
+                <svg class="desk-art" viewBox="0 0 800 600" role="img" aria-label="Illustration: a small shop owner at a desk covered in loan papers, receipts and handwritten figures">
+                  <defs>
+                    <linearGradient id="dm-wall" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#1B2C3D" />
+                      <stop offset="1" stop-color="#0E1A26" />
+                    </linearGradient>
+                    <radialGradient id="dm-win" cx="0.5" cy="0.4" r="0.6">
+                      <stop offset="0" stop-color="#F0BE7C" stop-opacity=".55" />
+                      <stop offset="1" stop-color="#F0BE7C" stop-opacity="0" />
+                    </radialGradient>
+                    <radialGradient id="dm-lamp" cx="0.5" cy="0.5" r="0.5">
+                      <stop offset="0" stop-color="#E7A75E" stop-opacity=".55" />
+                      <stop offset="1" stop-color="#E7A75E" stop-opacity="0" />
+                    </radialGradient>
+                    <linearGradient id="dm-desk" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#513A28" />
+                      <stop offset=".28" stop-color="#3B2A1D" />
+                      <stop offset="1" stop-color="#241A13" />
+                    </linearGradient>
+                    <linearGradient id="dm-kurti" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#237C74" />
+                      <stop offset="1" stop-color="#12433F" />
+                    </linearGradient>
+                    <linearGradient id="dm-page" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#FBF8EF" />
+                      <stop offset="1" stop-color="#E4DCC9" />
+                    </linearGradient>
+                    <linearGradient id="dm-shelf" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#2C4152" />
+                      <stop offset="1" stop-color="#1B2A37" />
+                    </linearGradient>
+                    <filter id="dm-blur" x="-40%" y="-40%" width="180%" height="180%">
+                      <feGaussianBlur stdDeviation="9" />
+                    </filter>
+                  </defs>
+
+                  <!-- room -->
+                  <rect width="800" height="600" fill="url(#dm-wall)" />
+                  <g opacity=".5" stroke="#2A3F52" stroke-width="1">
+                    <path d="M0 150h800M0 300h800M0 450h800" />
+                    <path d="M200 0v600M400 0v600M600 0v600" />
+                  </g>
+
+                  <!-- shop window with warm street light -->
+                  <g>
+                    <rect x="46" y="88" width="214" height="222" rx="8" fill="#0C1620" />
+                    <rect x="54" y="96" width="198" height="206" rx="4" fill="#182A38" />
+                    <rect x="54" y="96" width="198" height="206" rx="4" fill="url(#dm-win)" />
+                    <g fill="#0A1420" opacity=".85">
+                      <path d="M54 246h198v56H54z" />
+                      <path d="M78 250h26v-38h-26zM120 250h32v-52h-32zM168 250h24v-30h-24zM206 250h28v-44h-28z" />
+                      <path d="M64 218c8-14 24-14 32 0zM150 214c7-12 21-12 28 0z" />
+                    </g>
+                    <g stroke="#3A5266" stroke-width="3" fill="none">
+                      <rect x="46" y="88" width="214" height="222" rx="8" />
+                      <path d="M153 88v222M46 196h214" />
+                    </g>
+                    <ellipse cx="150" cy="300" rx="120" ry="60" fill="url(#dm-win)" filter="url(#dm-blur)" opacity=".7" />
+                  </g>
+
+                  <!-- hanging sachets -->
+                  <g opacity=".8">
+                    <path d="M560 96h120" stroke="#33495C" stroke-width="2" />
+                    <g fill="#1E6B66">
+                      <rect x="566" y="98" width="18" height="30" rx="2" opacity=".55" />
+                      <rect x="590" y="98" width="18" height="24" rx="2" fill="#B06A4E" opacity=".5" />
+                      <rect x="614" y="98" width="18" height="34" rx="2" fill="#C79A54" opacity=".5" />
+                      <rect x="638" y="98" width="18" height="26" rx="2" fill="#2E7D8F" opacity=".55" />
+                      <rect x="662" y="98" width="18" height="30" rx="2" fill="#5B8C6E" opacity=".5" />
+                    </g>
+                  </g>
+
+                  <!-- shelf with jars -->
+                  <g>
+                    <rect x="540" y="196" width="216" height="9" rx="2" fill="url(#dm-shelf)" />
+                    <rect x="540" y="304" width="216" height="9" rx="2" fill="url(#dm-shelf)" />
+                    <g>
+                      <rect x="556" y="160" width="34" height="36" rx="4" fill="#25414F" />
+                      <rect x="556" y="160" width="34" height="12" rx="3" fill="#3A6070" />
+                      <rect x="602" y="150" width="40" height="46" rx="5" fill="#2A4B48" />
+                      <rect x="602" y="150" width="40" height="10" rx="3" fill="#3D6E62" />
+                      <rect x="656" y="166" width="28" height="30" rx="4" fill="#3B3244" />
+                      <rect x="694" y="154" width="44" height="42" rx="4" fill="#31404E" />
+                      <rect x="580" y="262" width="52" height="42" rx="4" fill="#2B3F4B" />
+                      <rect x="646" y="270" width="38" height="34" rx="4" fill="#3E3328" />
+                      <rect x="694" y="258" width="46" height="46" rx="4" fill="#28404A" />
+                    </g>
+                    <path d="M540 196h216" stroke="#5B7788" stroke-width="1" opacity=".55" />
+                  </g>
+
+                  <!-- hanging lamp -->
+                  <g>
+                    <path d="M430 0v122" stroke="#2A3D4C" stroke-width="2" />
+                    <path d="M398 122h64l-14 40h-36z" fill="#25404B" />
+                    <path d="M398 122h64l-4 8h-56z" fill="#3E6470" />
+                    <ellipse cx="430" cy="162" rx="11" ry="5" fill="#F4CE96" />
+                    <ellipse cx="430" cy="330" rx="230" ry="180" fill="url(#dm-lamp)" filter="url(#dm-blur)" opacity=".85" />
+                  </g>
+
+                  <!-- shop owner -->
+                  <g id="deskOwner">
+                    <ellipse cx="406" cy="420" rx="120" ry="18" fill="#08111A" opacity=".45" />
+                    <!-- chair -->
+                    <path d="M300 424v-70a18 18 0 0 1 18-18h176a18 18 0 0 1 18 18v70z" fill="#1A2A36" />
+                    <!-- torso -->
+                    <path d="M330 424c0-56 30-92 76-92s78 36 78 92z" fill="url(#dm-kurti)" />
+                    <path d="M330 424c0-56 30-92 76-92 12 0 22 2 32 7-28 10-46 38-46 85z" fill="#0F3B38" opacity=".55" />
+                    <!-- collar + buttons -->
+                    <path d="M388 336l18 20 18-20 10 6-28 26-28-26z" fill="#B8D8CA" opacity=".55" />
+                    <g fill="#B8D8CA" opacity=".28">
+                      <circle cx="406" cy="384" r="2.4" />
+                      <circle cx="406" cy="404" r="2.4" />
+                    </g>
+                    <!-- left arm resting on the desk -->
+                    <path d="M344 360c-26 14-40 38-44 64h34c4-20 14-36 30-46z" fill="#1C6B65" />
+                    <ellipse cx="322" cy="428" rx="20" ry="11" fill="#C08B62" />
+                    <!-- neck + head -->
+                    <path d="M388 320h36v26h-36z" fill="#B87F58" />
+                    <ellipse cx="406" cy="288" rx="43" ry="48" fill="#C99064" />
+                    <path d="M363 282c0-32 18-52 43-52s43 20 43 52c-8-16-22-24-43-24s-35 8-43 24z" fill="#1A2833" />
+                    <path d="M363 292c-2 16 4 30 14 36-6-12-8-24-6-36z" fill="#1A2833" opacity=".7" />
+                    <path d="M449 292c2 16-4 30-14 36 6-12 8-24 6-36z" fill="#1A2833" opacity=".7" />
+                    <!-- glasses -->
+                    <g fill="none" stroke="#E9C9A2" stroke-width="2.4" opacity=".9">
+                      <rect x="376" y="282" width="26" height="18" rx="6" />
+                      <rect x="410" y="282" width="26" height="18" rx="6" />
+                      <path d="M402 290h8" />
+                    </g>
+                    <!-- beard + mouth -->
+                    <path d="M384 312c6 14 16 22 22 22s16-8 22-22c-6 4-14 6-22 6s-16-2-22-6z" fill="#2B3942" opacity=".85" />
+                    <path d="M398 322c4 4 12 4 16 0" stroke="#7A4A32" stroke-width="2" fill="none" />
+                    <!-- rim light from the lamp -->
+                    <path d="M441 250c12 16 14 44 4 62-2-24-6-46-14-58z" fill="#F4CE96" opacity=".22" />
+                  </g>
+
+                  <!-- desk -->
+                  <g>
+                    <path d="M0 470h800v130H0z" fill="#1C1510" />
+                    <path d="M66 424h668l66 46H0z" fill="url(#dm-desk)" />
+                    <path d="M66 424h668l10 7H56z" fill="#6A4C33" opacity=".7" />
+                    <path d="M0 470h800v10H0z" fill="#0F0B07" opacity=".55" />
+                    <g stroke="#0E0A07" stroke-width="2" opacity=".25">
+                      <path d="M120 470v130M280 470v130M440 470v130M600 470v130" />
+                    </g>
+                  </g>
+
+                  <!-- desk clutter: ledger, slips, calculator, tea -->
+                  <g>
+                    <!-- open ledger -->
+                    <g>
+                      <path d="M448 436h108l40 52H426z" fill="#0E0A07" opacity=".5" />
+                      <path d="M452 432h100v46H452z" fill="url(#dm-page)" />
+                      <path d="M552 432h96v46h-96z" fill="url(#dm-page)" />
+                      <path d="M548 432h8v46h-8z" fill="#CDBF9F" />
+                      <g stroke="#8C8168" stroke-width="1.2" opacity=".65">
+                        <path d="M462 444h80M462 452h74M462 460h80M562 444h74M562 452h80M562 460h66" />
+                      </g>
+                      <path d="M440 478h220v6H440z" fill="#3A2B1E" />
+                    </g>
+                    <!-- loose slips on the left -->
+                    <g>
+                      <path d="M150 448l92-14 14 54-92 14z" fill="#EFE7D6" />
+                      <path d="M146 462l96-12 10 44-96 12z" fill="#F7F1E3" />
+                      <g stroke="#A79A80" stroke-width="1.4">
+                        <path d="M160 480l62-8M163 490l54-7M166 500l62-8" />
+                      </g>
+                      <path d="M212 466l24-3" stroke="#0F6F68" stroke-width="2.4" />
+                    </g>
+                    <!-- calculator -->
+                    <g>
+                      <rect x="322" y="452" width="74" height="48" rx="5" fill="#25333D" />
+                      <rect x="330" y="458" width="58" height="12" rx="2" fill="#9FB9A8" opacity=".8" />
+                      <g fill="#5E7A88">
+                        <rect x="331" y="476" width="11" height="8" rx="1.5" />
+                        <rect x="347" y="476" width="11" height="8" rx="1.5" />
+                        <rect x="363" y="476" width="11" height="8" rx="1.5" />
+                        <rect x="379" y="476" width="9" height="8" rx="1.5" />
+                        <rect x="331" y="488" width="11" height="8" rx="1.5" />
+                        <rect x="347" y="488" width="11" height="8" rx="1.5" />
+                        <rect x="363" y="488" width="11" height="8" rx="1.5" />
+                      </g>
+                      <rect x="378" y="488" width="10" height="8" rx="1.5" fill="#E7A75E" />
+                    </g>
+                    <!-- tea glass -->
+                    <g>
+                      <path d="M686 442h34l-5 40h-24z" fill="#B98A5A" opacity=".55" />
+                      <path d="M689 458h28l-3 22h-22z" fill="#8A4A2A" opacity=".55" />
+                      <path d="M686 442h34" stroke="#D9B98E" stroke-width="2" />
+                      <ellipse cx="703" cy="484" rx="19" ry="4" fill="#0E0A07" opacity=".35" />
+                    </g>
+                    <!-- pen -->
+                    <path d="M300 500l58-16 3 7-57 17z" fill="#D9C7A4" />
+                    <path d="M300 500l-12 4 10 5z" fill="#2B3A45" />
+                  </g>
+
+                  <!-- ambient vignette -->
+                  <rect width="800" height="600" fill="none" />
+                  <path d="M0 0h800v600H0z" fill="none" stroke="#08111A" stroke-width="0" />
+                </svg>
+              </div>
+              <span class="desk-shadow" aria-hidden="true"></span>
+            </div>
+
+            <!-- the papers that travel through the whole story -->
+            <div class="papers" id="papers" aria-hidden="true">
+              <article class="paper p1">
+                <span class="paper-tag">দাদন · Slip 04</span>
+                <strong class="paper-num">৳10,000</strong>
+                <span class="paper-note">received in cash</span>
+                <span class="paper-line"></span>
+                <span class="paper-stamp">DADON</span>
+              </article>
+              <article class="paper p2 p-amber">
+                <span class="paper-tag">Daily collection</span>
+                <strong class="paper-num">৳200</strong>
+                <span class="paper-note">× 60 days = ?</span>
+                <span class="paper-stamp">COLLECT</span>
+              </article>
+              <article class="paper p3">
+                <span class="paper-tag">Repayment slip</span>
+                <strong class="paper-num">12,000</strong>
+                <span class="paper-note">what he must return</span>
+                <span class="paper-stamp">DUPLICATE</span>
+              </article>
+              <article class="paper p4 p-mint">
+                <span class="paper-tag">Handwritten note</span>
+                <strong class="paper-num">+2,000</strong>
+                <span class="paper-note">extra cost?</span>
+                <span class="paper-stamp">?</span>
+              </article>
+              <article class="paper p5 p-slip">
+                <span class="paper-tag">Collection sheet</span>
+                <strong class="paper-num">017</strong>
+                <span class="paper-note">days paid</span>
+                <span class="paper-line"></span>
+                <span class="paper-stamp">PAID</span>
+              </article>
+              <article class="paper p6">
+                <span class="paper-tag">ID copy</span>
+                <strong class="paper-num">ঋণ</strong>
+                <span class="paper-note">kept with the lender</span>
+                <span class="paper-stamp">HOLD</span>
+              </article>
+              <article class="paper p7 p-amber">
+                <span class="paper-tag">Notebook page</span>
+                <strong class="paper-num">60</strong>
+                <span class="paper-note">days to repay</span>
+                <span class="paper-stamp">TERM</span>
+              </article>
+              <article class="paper p8 p-mint">
+                <span class="paper-tag">Savings plan</span>
+                <strong class="paper-num">৳500</strong>
+                <span class="paper-note">left at month end</span>
+                <span class="paper-stamp">MARGIN</span>
+              </article>
+            </div>
+
+            <div class="doodles" id="doodles" aria-hidden="true">
+              <span class="doodle d1">৳200 × 60</span>
+              <span class="doodle d2">+ 2,000?</span>
+              <span class="doodle d3">৩০ দিন</span>
+              <span class="doodle d4">12,000</span>
+              <span class="doodle d5">?</span>
+            </div>
+
+            <!-- ---------- Chapter 2 · the real cost ---------- -->
+            <div class="board calc-board" id="calcBoard" aria-hidden="true">
+              <div class="board-inner">
+                <div class="board-head">
+                  <div>
+                    <span class="board-eyebrow" data-i18n="story.calc.eyebrow">Debt reality check</span>
+                    <h3 data-i18n="story.calc.title">What the loan actually costs</h3>
+                  </div>
+                  <span class="board-badge" data-i18n="story.badge.sample">Sample loan</span>
+                </div>
+                <div class="calc-grid">
+                  <div class="calc-cell">
+                    <span data-i18n="story.calc.borrowed">Amount borrowed</span>
+                    <strong data-tally="10000">৳10,000</strong>
+                    <em data-i18n="story.calc.borrowedNote">Principal received in cash</em>
+                  </div>
+                  <div class="calc-cell">
+                    <span data-i18n="story.calc.repay">Total repayment</span>
+                    <strong data-tally="12000">৳12,000</strong>
+                    <em data-i18n="story.calc.repayNote">6 installments × ৳2,000</em>
+                  </div>
+                  <div class="calc-cell is-extra">
+                    <span data-i18n="story.calc.extra">Additional cost</span>
+                    <strong data-tally="2000">৳2,000</strong>
+                    <em data-i18n="story.calc.extraNote">20% of principal, in 60 days</em>
+                  </div>
+                  <div class="calc-cell">
+                    <span data-i18n="story.calc.duration">Loan duration</span>
+                    <strong data-tally="60" data-tally-prefix="" data-suffix=" days">60 days</strong>
+                    <em data-i18n="story.calc.durationNote">Collected daily, in cash</em>
+                  </div>
+                </div>
+                <div class="calc-flow">
+                  <span class="cf-line" aria-hidden="true"></span>
+                  <span>৳10,000</span><span>+</span><span>৳2,000</span><span>=</span><strong>৳12,000</strong>
+                  <span class="cf-tag" data-i18n="story.calc.flat">Flat cost over 60 days</span>
+                </div>
+                <div class="board-foot">
+                  <span data-i18n="story.calc.foot">Annualised flat equivalent ≈ 122% — simple scaling, not an APR.</span>
+                  <span>BDT</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ---------- Chapter 3 · the pressure ---------- -->
+            <div class="board risk-board" id="riskBoard" aria-hidden="true">
+              <div class="board-inner">
+                <div class="board-head">
+                  <div>
+                    <span class="board-eyebrow" data-i18n="story.risk.eyebrow">Risk analysis</span>
+                    <h3 data-i18n="story.risk.title">Monthly cash flow</h3>
+                  </div>
+                  <span class="board-badge" data-i18n="story.risk.badge">Rule-based</span>
+                </div>
+                <div class="bars">
+                  <div class="bar-row">
+                    <div class="bar-label"><span data-i18n="story.risk.income">Monthly income</span><b>৳18,000</b></div>
+                    <div class="bar-track"><span class="bar-fill is-soft" style="--w:100%"></span></div>
+                  </div>
+                  <div class="bar-row">
+                    <div class="bar-label"><span data-i18n="story.risk.essentials">Essential expenses</span><b>৳11,500</b></div>
+                    <div class="bar-track"><span class="bar-fill" style="--w:64%"></span></div>
+                  </div>
+                  <div class="bar-row">
+                    <div class="bar-label"><span data-i18n="story.risk.installments">Loan installments</span><b>৳6,000</b></div>
+                    <div class="bar-track"><span class="bar-fill is-amber" style="--w:33%"></span></div>
+                  </div>
+                  <div class="bar-row">
+                    <div class="bar-label"><span data-i18n="story.risk.remaining">Remaining balance</span><b>৳500</b></div>
+                    <div class="bar-track"><span class="bar-fill is-danger" style="--w:3%"></span></div>
+                  </div>
+                </div>
+                <div class="risk-summary">
+                  <div class="gauge">
+                    <svg viewBox="0 0 120 70" aria-hidden="true">
+                      <path class="gauge-track" d="M14 60a46 46 0 0 1 92 0" />
+                      <path class="gauge-fill" id="riskGaugeFill" d="M14 60a46 46 0 0 1 92 0" stroke-dasharray="144.5" stroke-dashoffset="144.5" />
+                      <line class="gauge-needle" id="riskNeedle" x1="60" y1="56" x2="60" y2="22" transform="rotate(-90 60 56)" />
+                      <circle class="gauge-pin" cx="60" cy="56" r="2.6" />
+                    </svg>
+                  </div>
+                  <div class="risk-readout">
+                    <span data-i18n="story.risk.pressure">Repayment pressure</span>
+                    <strong>63<small> /100 · <span data-i18n="story.risk.high">High</span></small></strong>
+                    <p data-i18n="story.risk.note">Illustrative rule-based assessment — not a prediction, credit score or approval decision.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ---------- Chapter 4 · two paths ---------- -->
+            <div class="board compare-board" id="compareBoard" aria-hidden="true">
+              <div class="board-inner">
+                <div class="board-head">
+                  <div>
+                    <span class="board-eyebrow" data-i18n="story.compare.eyebrow">Escape plan</span>
+                    <h3 data-i18n="story.compare.title">Same principal, two terms</h3>
+                  </div>
+                  <span class="board-badge" data-i18n="story.badge.illustrative">Illustrative</span>
+                </div>
+                <div class="compare-split">
+                  <div class="path">
+                    <div class="path-head"><span data-i18n="story.compare.a">Path A · Current informal loan</span><i></i></div>
+                    <strong>৳12,000</strong>
+                    <ul>
+                      <li><span data-i18n="story.compare.a1">Additional cost</span><b>৳2,000</b></li>
+                      <li><span data-i18n="story.compare.a2">Duration</span><b data-i18n="story.compare.days60">60 days</b></li>
+                      <li><span data-i18n="story.compare.a3">Schedule</span><b data-i18n="story.compare.daily">Daily ৳200</b></li>
+                      <li><span data-i18n="story.compare.a4">Paper trail</span><b data-i18n="story.compare.none">None</b></li>
+                    </ul>
+                  </div>
+                  <div class="path is-better">
+                    <div class="path-head"><span data-i18n="story.compare.b">Path B · Illustrative MFI / NGO</span><i></i></div>
+                    <strong>৳10,700</strong>
+                    <ul>
+                      <li><span data-i18n="story.compare.b1">Estimated cost</span><b>৳700</b></li>
+                      <li><span data-i18n="story.compare.a2">Duration</span><b data-i18n="story.compare.days60">60 days</b></li>
+                      <li><span data-i18n="story.compare.b3">Schedule</span><b data-i18n="story.compare.weekly">Weekly, written</b></li>
+                      <li><span data-i18n="story.compare.b4">Conditions</span><b data-i18n="story.compare.fee">1% fee · eligibility</b></li>
+                    </ul>
+                  </div>
+                </div>
+                <svg class="compare-links" viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="cl cl-a" d="M66 1C66 16 148 22 196 24" fill="none" stroke="#E7A75E" stroke-width="1" opacity=".5" vector-effect="non-scaling-stroke" />
+                  <path class="cl cl-b" d="M334 1C334 16 252 22 204 24" fill="none" stroke="#2AA79B" stroke-width="1" opacity=".65" vector-effect="non-scaling-stroke" />
+                </svg>
+                <div class="compare-save">
+                  <span data-i18n="story.compare.saveLabel">Illustrative difference over the same term</span>
+                  <strong>−৳1,300</strong>
+                </div>
+                <div class="board-foot">
+                  <span data-i18n="story.compare.foot">Est. repayment = 10,000 + (10,000 × 42.5% × 60 ÷ 365). Not an offer or an approval.</span>
+                  <span>BDT</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ---------- Chapter 5 · Rin Khata ---------- -->
+            <div class="board pass-board" id="passbookBoard" aria-hidden="true">
+              <div class="board-inner">
+                <div class="board-head">
+                  <div>
+                    <span class="board-eyebrow">Rin Khata · ঋণ খাতা</span>
+                    <h3 data-i18n="story.pass.title">Loan DM-LN-0001 · Rahim Ahmed</h3>
+                  </div>
+                  <span class="board-badge" data-i18n="story.pass.badge">Live ledger</span>
+                </div>
+                <div class="pass-stats">
+                  <div class="pass-stat"><span data-i18n="story.pass.loan">Loan amount</span><strong>৳10,000</strong></div>
+                  <div class="pass-stat"><span data-i18n="story.pass.paid">Amount paid</span><strong>৳6,000</strong></div>
+                  <div class="pass-stat is-remaining"><span data-i18n="story.pass.remaining">Remaining</span><strong>৳6,000</strong></div>
+                </div>
+                <div class="ledger">
+                  <div class="ledger-head">
+                    <span data-i18n="story.pass.colNo">Installment</span>
+                    <span data-i18n="story.pass.colDate">Date</span>
+                    <span data-i18n="story.pass.colAmount">Amount</span>
+                    <span data-i18n="story.pass.colStatus">Status</span>
+                  </div>
+                  <div class="ledger-row">
+                    <b>#01</b><span>12 Nov</span><b>৳2,000</b><span class="st is-paid" data-i18n="story.pass.paidWord">Paid</span>
+                  </div>
+                  <div class="ledger-row">
+                    <b>#02</b><span>22 Nov</span><b>৳2,000</b><span class="st is-paid" data-i18n="story.pass.paidWord">Paid</span>
+                  </div>
+                  <div class="ledger-row">
+                    <b>#03</b><span>02 Dec</span><b>৳2,000</b><span class="st is-paid" data-i18n="story.pass.paidWord">Paid</span>
+                  </div>
+                  <div class="ledger-row">
+                    <b>#04</b><span>12 Dec</span><b>৳2,000</b><span class="st is-next" data-i18n="story.pass.upcoming">Upcoming</span>
+                  </div>
+                  <div class="ledger-row">
+                    <b>#05</b><span>22 Dec</span><b>৳2,000</b><span class="st is-next" data-i18n="story.pass.upcoming">Upcoming</span>
+                  </div>
+                </div>
+                <div class="pass-progress">
+                  <span data-i18n="story.pass.progress">3 of 6 installments paid</span>
+                  <span class="pass-track"><span class="pass-fill" id="passFill"></span></span>
+                  <span>50%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ---------- Chapter 6 · clarity ---------- -->
+            <div class="board clarity-board" id="clarityBoard" aria-hidden="true">
+              <div class="board-inner">
+                <div class="board-head">
+                  <div>
+                    <span class="board-eyebrow" data-i18n="story.clarity.eyebrow">Financial clarity</span>
+                    <h3 data-i18n="story.clarity.title">Everything in its place</h3>
+                  </div>
+                  <span class="board-badge" data-i18n="story.clarity.badge">Organised</span>
+                </div>
+                <div class="clarity-grid">
+                  <div class="clarity-cell"><span data-i18n="story.clarity.c1">Real cost known</span><strong>100%</strong></div>
+                  <div class="clarity-cell is-good"><span data-i18n="story.clarity.c2">Fairer path</span><strong>−৳1,300</strong></div>
+                  <div class="clarity-cell"><span data-i18n="story.clarity.c3">Installments paid</span><strong>3 / 6</strong></div>
+                </div>
+                <div class="clarity-flags">
+                  <span><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="story.clarity.f1">Debt understood</span></span>
+                  <span><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="story.clarity.f2">Schedule visible</span></span>
+                  <span><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="story.clarity.f3">Next step ready</span></span>
+                </div>
+                <div class="board-foot">
+                  <span data-i18n="story.clarity.foot">Same person. Same loan. A different view.</span>
+                  <span class="cf-tag" data-i18n="story.badge.data">Sample data</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ---------- Chapter captions ---------- -->
+        <div class="cine-captions" id="cineCaptions">
+
+          <article class="cap" data-cap="1">
+            <div class="cap-meta"><i></i><span data-i18n="story.ch1.meta">Chapter 01 · The Chaos</span></div>
+            <h2 data-i18n="story.ch1.h">Every Loan Has a Story.</h2>
+            <span class="cap-sub" data-i18n="story.ch1.sub">But do you know what it really costs?</span>
+            <p data-i18n="story.ch1.p">Sixty daily slips. One notebook. A figure that changes every time it is spoken aloud. The papers are the only record — and nobody has added them up.</p>
+            <div class="cap-stats">
+              <div class="cap-stat"><span data-i18n="story.ch1.s1">Collected daily</span><strong>৳200</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch1.s2">Written record</span><strong data-i18n="story.ch1.s2v">None</strong></div>
+            </div>
+          </article>
+
+          <article class="cap" data-cap="2">
+            <div class="cap-meta"><i></i><span data-i18n="story.ch2.meta">Chapter 02 · The Real Cost</span></div>
+            <h2 data-i18n="story.ch2.h">See Beyond the Amount You Borrow.</h2>
+            <p data-i18n="story.ch2.p">When the papers line up, the extra cost stops hiding. A ৳10,000 loan becomes ৳12,000 — and the ৳2,000 in between is the part nobody wrote down.</p>
+            <div class="cap-stats">
+              <div class="cap-stat"><span data-i18n="story.ch2.s1">Amount borrowed</span><strong>৳10,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch2.s2">Total repayment</span><strong>৳12,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch2.s3">Additional cost</span><strong>৳2,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch2.s4">Duration</span><strong data-i18n="story.compare.days60">60 days</strong></div>
+            </div>
+            <p class="cap-note"><svg class="ic" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="story.ch2.note">All figures are illustrative sample data for one sample loan.</span></p>
+          </article>
+
+          <article class="cap" data-cap="3">
+            <div class="cap-meta"><i></i><span data-i18n="story.ch3.meta">Chapter 03 · The Pressure</span></div>
+            <h2 data-i18n="story.ch3.h">Can Your Income Carry the Weight?</h2>
+            <p data-i18n="story.ch3.p">Income arrives once a month. Essentials take their share first. The installment takes most of what is left — and the family is left with ৳500.</p>
+            <div class="cap-stats">
+              <div class="cap-stat"><span data-i18n="story.ch3.s1">Monthly income</span><strong>৳18,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch3.s2">Essentials</span><strong>৳11,500</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch3.s3">Installments</span><strong>৳6,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch3.s4">Remaining</span><strong>৳500</strong></div>
+            </div>
+            <p class="cap-note"><svg class="ic" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="story.ch3.note">A transparent, rule-based illustration of repayment pressure — not a guaranteed prediction or a credit approval decision.</span></p>
+          </article>
+
+          <article class="cap" data-cap="4">
+            <div class="cap-meta"><i></i><span data-i18n="story.ch4.meta">Chapter 04 · A Different Path</span></div>
+            <h2 data-i18n="story.ch4.h">What If There Was a Clearer Way?</h2>
+            <p data-i18n="story.ch4.p">Same principal, two different terms. One path is verbal and daily; the other is written, scheduled, and estimated to cost ৳1,300 less over the same 60 days.</p>
+            <div class="cap-stats">
+              <div class="cap-stat"><span data-i18n="story.ch4.s1">Current repayment</span><strong>৳12,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch4.s2">Illustrative alternative</span><strong>৳10,700</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch4.s3">Estimated difference</span><strong>−৳1,300</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch4.s4">Approval</span><strong data-i18n="story.ch4.s4v">Not guaranteed</strong></div>
+            </div>
+            <p class="cap-note"><svg class="ic" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="story.ch4.note">Illustrative comparison only — not a loan offer, quote or guaranteed saving. Real terms include fees and eligibility checks.</span></p>
+          </article>
+
+          <article class="cap" data-cap="5">
+            <div class="cap-meta"><i></i><span data-i18n="story.ch5.meta">Chapter 05 · Rin Khata</span></div>
+            <h2 data-i18n="story.ch5.h">Every Payment Has a Place.</h2>
+            <p data-i18n="story.ch5.p">The scattered slips return — but this time they align. Each payment gets a row, each row gets a date, and the remaining balance finally stops being a guess.</p>
+            <div class="cap-stats">
+              <div class="cap-stat"><span data-i18n="story.ch5.s1">Loan amount</span><strong>৳10,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch5.s2">Paid so far</span><strong>৳6,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch5.s3">Remaining</span><strong>৳6,000</strong></div>
+              <div class="cap-stat"><span data-i18n="story.ch5.s4">Next due</span><strong data-i18n="story.ch5.s4v">12 Dec · ৳2,000</strong></div>
+            </div>
+          </article>
+
+          <article class="cap" data-cap="6">
+            <div class="cap-meta"><i></i><span data-i18n="story.ch6.meta">Chapter 06 · Financial Clarity</span></div>
+            <h2 data-i18n="story.ch6.h">Your Debt Doesn't Define Your Future.</h2>
+            <p data-i18n="story.ch6.p">Take the first step toward understanding your debt and making more informed financial decisions. The desk is clear. The numbers are yours.</p>
+            <div class="cap-cta">
+              <a class="cine-btn" href="#/borrower/calculator" data-route="borrower/calculator">
+                <span data-i18n="story.ch6.cta">Start Your Debt Reality Check</span>
+                <svg class="ic" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+            <p class="cap-note optional"><svg class="ic" aria-hidden="true"><use href="#i-info"></use></svg><span data-i18n="story.ch6.note">Frontend-only demo · illustrative sample data · no real money moves.</span></p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- AFTER THE STORY                                               -->
+    <!-- ============================================================= -->
+    <section class="story-end">
+      <div class="container story-end-inner">
+        <div>
+          <span class="eyebrow light" data-i18n="story.end.eyebrow">The story is a demo. The tools are real.</span>
+          <h2 data-i18n="story.end.title">That was one loan. Yours is next.</h2>
+          <p data-i18n="story.end.sub">The same four figures, the same arithmetic and the same ledger power the live prototype behind this story.</p>
+        </div>
+        <div class="story-end-cta">
+          <a class="btn btn-gold btn-lg" href="#/login" data-route="login">
+            <span data-i18n="story.end.cta">Enter the live demo</span>
+            <svg class="ic ic-sm"><use href="#i-arrow"></use></svg>
+          </a>
+          <a class="cine-btn-ghost" href="#/borrower/calculator" data-route="borrower/calculator">
+            <span data-i18n="story.end.cta2">Open the calculator</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="after-story">
+
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow" data-i18n="feat.eyebrow">Built for borrowers</span>
+            <h2 data-i18n="feat.title">Four tools. One clearer financial picture.</h2>
+            <p class="section-sub" data-i18n="feat.sub">Every figure is illustrative sample data — but every interaction is real, and runs entirely in your browser.</p>
+          </div>
+          <div class="product-list">
+            <a class="product-row reveal" href="#/borrower/calculator" data-route="borrower/calculator">
+              <span class="product-num">01</span>
+              <h3 data-i18n="feat.1t">Debt Reality Check</h3>
+              <p data-i18n="feat.1d">Understand the real cost of your existing informal loan.</p>
+              <span class="pr-arrow"><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></span>
+            </a>
+            <a class="product-row reveal" href="#/borrower/risk" data-route="borrower/risk">
+              <span class="product-num">02</span>
+              <h3 data-i18n="feat.2t">Risk Analysis</h3>
+              <p data-i18n="feat.2d">Identify repayment pressure and financial risks.</p>
+              <span class="pr-arrow"><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></span>
+            </a>
+            <a class="product-row reveal" href="#/borrower/escape" data-route="borrower/escape">
+              <span class="product-num">03</span>
+              <h3 data-i18n="feat.3t">Escape Plan</h3>
+              <p data-i18n="feat.3d">Compare fairer MFI/NGO alternatives.</p>
+              <span class="pr-arrow"><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></span>
+            </a>
+            <a class="product-row reveal" href="#/borrower/rinkhata" data-route="borrower/rinkhata">
+              <span class="product-num">04</span>
+              <h3 data-i18n="feat.4t">Rin Khata</h3>
+              <p data-i18n="feat.4d">Track every installment through a digital loan passbook.</p>
+              <span class="pr-arrow"><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="partners-band" id="partners">
+        <div class="container">
+          <div class="section-head light reveal">
+            <span class="eyebrow" data-i18n="lp.eyebrow">MFI / NGO partners</span>
+            <h2 data-i18n="lp.title">Illustrative plans, not loan offers</h2>
+            <p class="section-sub" data-i18n="lp.sub">Sample partners used for comparison inside this prototype. Names, rates and savings are illustrative only.</p>
+          </div>
+          <div class="partner-strip" id="landingPartners"></div>
+        </div>
+      </section>
+
+      <section class="section" id="portals">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow" data-i18n="portals.eyebrow">Two portals · one ledger</span>
+            <h2 data-i18n="portals.title">Judge both sides of the journey</h2>
+            <p class="section-sub" data-i18n="portals.sub">Switch roles at any time. The borrower portal and the MFI portal read and write the same browser storage.</p>
+          </div>
+          <div class="portals-editorial">
+            <article class="portal-tile reveal">
+              <span class="pt-icon"><svg class="ic"><use href="#i-user"></use></svg></span>
+              <h3 data-i18n="portals.bt">Borrower portal</h3>
+              <p data-i18n="portals.bd">Check the real cost, read your risk, compare partners, send a referral and follow every installment in Rin Khata.</p>
+              <button class="pt-link" type="button" data-demo-login="borrower">
+                <span data-i18n="portals.bcta">Enter borrower demo</span>
+                <svg class="ic ic-sm"><use href="#i-arrow"></use></svg>
+              </button>
+            </article>
+            <article class="portal-tile is-dark reveal">
+              <span class="pt-icon"><svg class="ic"><use href="#i-building"></use></svg></span>
+              <h3 data-i18n="portals.mt">MFI / NGO portal</h3>
+              <p data-i18n="portals.md">Review referral leads, create loan accounts, mark installments paid and watch the shared ledger update.</p>
+              <button class="pt-link" type="button" data-demo-login="mfi">
+                <span data-i18n="portals.mcta">Enter MFI demo</span>
+                <svg class="ic ic-sm"><use href="#i-arrow"></use></svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container about-new">
+          <div class="reveal">
+            <span class="eyebrow" data-i18n="about.eyebrow">About Dadon Mukti</span>
+            <h2 data-i18n="about.title">A free, Bangla-first way out of the debt trap</h2>
+            <p data-i18n="about.p1">Dadon Mukti (দাদন মুক্তি) is a prototype financial-inclusion platform for borrowers who take informal loans — often daily-installment "dadon" credit — without knowing the true price. It turns a confusing repayment plan into a clear, comparable picture.</p>
+            <p data-i18n="about.p2">The prototype pairs a borrower app with a shared MFI/NGO ledger, so a referral, a loan account and a payment are visible on both sides. Everything runs in the browser with sample data.</p>
+            <div class="about-points">
+              <div><svg class="ic ic-sm"><use href="#i-check"></use></svg><span data-i18n="about.point1">Bangla and English interface</span></div>
+              <div><svg class="ic ic-sm"><use href="#i-check"></use></svg><span data-i18n="about.point2">Transparent, rule-based calculations</span></div>
+              <div><svg class="ic ic-sm"><use href="#i-check"></use></svg><span data-i18n="about.point3">Consent-first referral sharing</span></div>
+            </div>
+          </div>
+          <aside class="disclaimer-panel reveal">
+            <h3><svg class="ic ic-sm"><use href="#i-info"></use></svg><span data-i18n="about.dt">Demo disclaimer</span></h3>
+            <p data-i18n="about.d1">This is a frontend-only prototype built for the Aethermind 2026 Innovation Challenge. It has no backend, no real accounts and no real money movement.</p>
+            <p data-i18n="about.d2">Loan figures, risk scores, MFI partners, savings and receipts are illustrative sample data. The risk score is a transparent rule-based simulation, not an AI credit decision or financial advice.</p>
+            <p data-i18n="about.d3">No information leaves your browser. Data persists in localStorage on this device only.</p>
+          </aside>
+        </div>
+      </section>
+
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo-mark.png" alt="" width="34" height="34" />
+          <div>
+            <strong>DADON MUKTI</strong>
+            <p data-i18n="footer.tag">Know Your Debt. Find a Fairer Way.</p>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#/home" data-route="home" data-i18n="nav.home">Home</a>
+          <a href="#how" data-scroll="#how" data-i18n="nav.how">How It Works</a>
+          <a href="#/borrower/calculator" data-route="borrower/calculator" data-i18n="nav.calculator">Loan Calculator</a>
+          <a href="#/login" data-route="login" data-i18n="nav.login">Login / Register</a>
+        </nav>
+        <p class="footer-note" data-i18n="footer.note">Frontend-only prototype · Sample data · No real transactions</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ============================================================= -->
+  <!-- LOGIN / REGISTER                                              -->
+  <!-- ============================================================= -->
+  <div class="view" id="view-login">
+    <div class="auth-wrap">
+      <div class="auth-brand">
+        <a class="brand on-dark" href="#/home" data-route="home">
+          <img src="assets/logo-mark.png" alt="" width="40" height="40" />
+          <span class="brand-text"><strong>DADON MUKTI</strong><small data-i18n="brand.tagline">Know Your Debt. Find a Fairer Way.</small></span>
+        </a>
+        <h2 data-i18n-html="auth.hero">One ledger.<br />Two ways in.</h2>
+        <p data-i18n="auth.herosub">Sign in with a demo account, or continue as either role to explore the full borrower-to-MFI journey.</p>
+        <ul class="auth-list">
+          <li><svg class="ic ic-sm"><use href="#i-check"></use></svg><span data-i18n="auth.list1">Sample borrower profile pre-loaded</span></li>
+          <li><svg class="ic ic-sm"><use href="#i-check"></use></svg><span data-i18n="auth.list2">Shared localStorage ledger</span></li>
+          <li><svg class="ic ic-sm"><use href="#i-check"></use></svg><span data-i18n="auth.list3">No real credentials, no backend</span></li>
+        </ul>
+        <div class="auth-quote">
+          <p data-i18n="auth.quote">"I knew I paid 12,000 for a 10,000 loan. I did not know what that meant per year."</p>
+          <span data-i18n="auth.quoteBy">— Sample borrower profile, Dhaka</span>
+        </div>
+      </div>
+
+      <div class="auth-panel">
+        <div class="auth-card card">
+          <div class="auth-tabs" role="tablist">
+            <button class="active" data-auth-tab="signin" role="tab" aria-selected="true" type="button" data-i18n="auth.signin">Sign in</button>
+            <button data-auth-tab="register" role="tab" aria-selected="false" type="button" data-i18n="auth.register">Register</button>
+          </div>
+
+          <form id="loginForm" class="auth-form" novalidate>
+            <h3 data-i18n="auth.welcome">Welcome back</h3>
+            <p class="muted small" data-i18n="auth.welcomesub">Use one of the demo accounts below.</p>
+            <label class="field">
+              <span class="label" data-i18n="auth.username">Username</span>
+              <input class="input" id="loginUser" name="username" autocomplete="username" placeholder="borrower" />
+              <em class="err" data-err="loginUser"></em>
+            </label>
+            <label class="field">
+              <span class="label" data-i18n="auth.password">Password</span>
+              <div class="input-with-btn">
+                <input class="input" id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="demo123" />
+                <button class="icon-btn" type="button" data-toggle-pass="loginPass" aria-label="Show password"><svg class="ic ic-sm"><use href="#i-lock"></use></svg></button>
+              </div>
+              <em class="err" data-err="loginPass"></em>
+            </label>
+            <p class="form-error" id="loginError" role="alert" hidden></p>
+            <button class="btn btn-primary btn-block" type="submit"><span data-i18n="auth.submit">Sign in</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button>
+            <div class="demo-accounts">
+              <span class="small muted" data-i18n="auth.tryDemo">Or jump straight in:</span>
+              <div class="demo-btns">
+                <button class="btn btn-soft btn-sm" type="button" data-demo-login="borrower"><svg class="ic ic-sm"><use href="#i-user"></use></svg><span data-i18n="auth.bdemo">Borrower demo</span></button>
+                <button class="btn btn-soft btn-sm" type="button" data-demo-login="mfi"><svg class="ic ic-sm"><use href="#i-building"></use></svg><span data-i18n="auth.mdemo">MFI demo</span></button>
+              </div>
+            </div>
+            <p class="demo-note small" data-i18n="auth.note">Demo credentials: borrower / demo123 · mfi / demo123. Demonstration only — not real authentication.</p>
+          </form>
+
+          <form id="registerForm" class="auth-form" novalidate hidden>
+            <h3 data-i18n="auth.regTitle">Create a demo borrower</h3>
+            <p class="muted small" data-i18n="auth.regSub">Stored in this browser only. No email or password is sent anywhere.</p>
+            <label class="field">
+              <span class="label" data-i18n="auth.name">Full name</span>
+              <input class="input" id="regName" placeholder="Rahim Ahmed" autocomplete="name" />
+              <em class="err" data-err="regName"></em>
+            </label>
+            <div class="field-row">
+              <label class="field">
+                <span class="label" data-i18n="calc.occupation">Occupation</span>
+                <input class="input" id="regOccupation" placeholder="Vegetable Vendor" />
+              </label>
+              <label class="field">
+                <span class="label" data-i18n="calc.income">Monthly Income (BDT)</span>
+                <input class="input" id="regIncome" type="number" min="0" step="500" placeholder="18000" />
+                <em class="err" data-err="regIncome"></em>
+              </label>
+            </div>
+            <label class="field">
+              <span class="label" data-i18n="auth.phone">Phone (optional)</span>
+              <input class="input" id="regPhone" placeholder="+880 17XX-XXXXXX" autocomplete="tel" />
+            </label>
+            <button class="btn btn-primary btn-block" type="submit"><span data-i18n="auth.createAccount">Create demo account</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button>
+            <p class="demo-note small" data-i18n="auth.regNote">Registration replaces the demo borrower profile on this device.</p>
+          </form>
+        </div>
+        <a class="back-home" href="#/home" data-route="home"><svg class="ic ic-sm"><use href="#i-arrow" style="transform:rotate(180deg);transform-origin:center"></use></svg><span data-i18n="auth.back">Back to homepage</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================= -->
+  <!-- BORROWER APP                                                  -->
+  <!-- ============================================================= -->
+  <div class="view app" id="view-borrower">
+    <div class="sidebar-backdrop" data-close-sidebar hidden></div>
+    <aside class="sidebar" id="bSidebar" aria-label="Borrower navigation">
+      <div class="sidebar-brand">
+        <img src="assets/logo-mark.png" alt="" width="34" height="34" />
+        <div><strong>DADON MUKTI</strong><small data-i18n="side.borrowerPortal">Borrower portal</small></div>
+        <button class="icon-btn sidebar-close" type="button" data-close-sidebar aria-label="Close menu"><svg class="ic"><use href="#i-x"></use></svg></button>
+      </div>
+      <nav class="side-nav">
+        <span class="side-label" data-i18n="side.menu">Menu</span>
+        <button class="nav-item" data-route="borrower/overview"><svg class="ic"><use href="#i-home"></use></svg><span data-i18n="side.overview">Overview</span></button>
+        <button class="nav-item" data-route="borrower/calculator"><svg class="ic"><use href="#i-calc"></use></svg><span data-i18n="side.checkLoan">Check My Loan</span></button>
+        <button class="nav-item" data-route="borrower/calculator" data-focus="results"><svg class="ic"><use href="#i-chart"></use></svg><span data-i18n="side.reality">Debt Reality Check</span></button>
+        <button class="nav-item" data-route="borrower/risk"><svg class="ic"><use href="#i-shield"></use></svg><span data-i18n="side.risk">Risk Analysis</span></button>
+        <button class="nav-item" data-route="borrower/escape"><svg class="ic"><use href="#i-trend"></use></svg><span data-i18n="side.escape">Escape Plan</span></button>
+        <span class="side-label" data-i18n="side.records">Records</span>
+        <button class="nav-item" data-route="borrower/referrals"><svg class="ic"><use href="#i-file"></use></svg><span data-i18n="side.referrals">My Referrals</span><span class="nav-dot" id="brefDot" hidden></span></button>
+        <button class="nav-item" data-route="borrower/rinkhata"><svg class="ic"><use href="#i-book"></use></svg><span data-i18n="side.rinkhata">Rin Khata</span></button>
+        <button class="nav-item" data-route="borrower/settings"><svg class="ic"><use href="#i-gear"></use></svg><span data-i18n="side.settings">Settings</span></button>
+      </nav>
+      <div class="side-foot">
+        <div class="side-user">
+          <span class="avatar" id="bAvatar">RA</span>
+          <div><strong data-borrower-name>Rahim Ahmed</strong><small data-borrower-role>Vegetable Vendor</small></div>
+        </div>
+        <button class="btn btn-logout" type="button" data-logout><svg class="ic ic-sm"><use href="#i-logout"></use></svg><span data-i18n="side.logout">Logout</span></button>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="icon-btn app-burger" type="button" data-open-sidebar aria-label="Open menu"><svg class="ic"><use href="#i-menu"></use></svg></button>
+        <div class="topbar-title"><span class="dot-live"></span><span id="bTopTitle">Overview</span></div>
+        <div class="topbar-actions">
+          <div class="role-switch" role="group" aria-label="Demo role switcher">
+            <button type="button" data-switch-role="borrower" class="active"><svg class="ic ic-sm"><use href="#i-user"></use></svg><span data-i18n="role.borrower">Borrower</span></button>
+            <button type="button" data-switch-role="mfi"><svg class="ic ic-sm"><use href="#i-building"></use></svg><span data-i18n="role.mfi">MFI</span></button>
+          </div>
+          <div class="lang-toggle compact" role="group" aria-label="Language selector">
+            <button type="button" data-lang="en" class="active">EN</button>
+            <button type="button" data-lang="bn">বাংলা</button>
+          </div>
+          <span class="badge badge-demo hide-sm" data-i18n="common.demoData">Demo data</span>
+        </div>
+      </header>
+
+      <div class="app-content" id="bContent">
+
+        <!-- BORROWER: OVERVIEW -->
+        <section class="page" data-page="borrower/overview">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.borrowerPortal">Borrower portal</span>
+              <h1><span data-i18n="bdash.hi">Hello</span>, <span data-borrower-name>Rahim Ahmed</span></h1>
+              <p class="muted"><span data-i18n="bdash.sub">Here is the honest picture of your current loan.</span> <span class="badge badge-gold"><span data-i18n="common.sample">Sample</span></span></p>
+            </div>
+            <div class="page-actions">
+              <button class="btn btn-ghost btn-sm" type="button" data-route="borrower/rinkhata"><svg class="ic ic-sm"><use href="#i-book"></use></svg><span data-i18n="side.rinkhata">Rin Khata</span></button>
+              <button class="btn btn-primary btn-sm" type="button" data-route="borrower/calculator"><svg class="ic ic-sm"><use href="#i-calc"></use></svg><span data-i18n="bdash.check">Check my loan</span></button>
+            </div>
+          </div>
+
+          <div class="stat-grid">
+            <article class="card stat">
+              <div class="stat-top"><span data-i18n="calc.borrowed">Amount Borrowed</span><span class="icon-badge teal sm"><svg class="ic ic-sm"><use href="#i-wallet"></use></svg></span></div>
+              <strong class="stat-value"><span id="bStatLoan">10,000</span> <small>BDT</small></strong>
+              <span class="stat-foot" data-i18n="bdash.informalLoan">Informal loan (sample)</span>
+            </article>
+            <article class="card stat">
+              <div class="stat-top"><span data-i18n="calc.repayment">Total Repayment</span><span class="icon-badge navy sm"><svg class="ic ic-sm"><use href="#i-receipt"></use></svg></span></div>
+              <strong class="stat-value"><span id="bStatRepay">12,000</span> <small>BDT</small></strong>
+              <span class="stat-foot" data-i18n="bdash.over60">Over 60 days, daily collection</span>
+            </article>
+            <article class="card stat">
+              <div class="stat-top"><span data-i18n="calc.extra">Extra Cost</span><span class="icon-badge gold sm"><svg class="ic ic-sm"><use href="#i-percent"></use></svg></span></div>
+              <strong class="stat-value danger"><span id="bStatExtra">2,000</span> <small>BDT</small></strong>
+              <span class="stat-foot" data-i18n="bdash.extraFoot">20% of the amount borrowed</span>
+            </article>
+            <article class="card stat">
+              <div class="stat-top"><span data-i18n="bdash.riskCard">Repayment Risk</span><span class="icon-badge danger sm"><svg class="ic ic-sm"><use href="#i-shield"></use></svg></span></div>
+              <strong class="stat-value" id="bStatRisk">High</strong>
+              <span class="stat-foot"><span data-i18n="bdash.score">Pressure score</span> <b id="bStatScore">63</b>/100</span>
+            </article>
+          </div>
+
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head">
+                <div><h3 data-i18n="bdash.chartTitle">Loan summary</h3><p class="muted small" data-i18n="bdash.chartSub">Borrowed vs total repayment vs paid so far</p></div>
+                <span class="badge badge-soft" data-i18n="common.bdt">BDT</span>
+              </div>
+              <div class="chart-area" id="bLoanChart"></div>
+              <div class="legend" id="bLoanLegend"></div>
+            </article>
+
+            <article class="card health-card">
+              <div class="card-head"><h3 data-i18n="bdash.health">Financial health</h3><span class="badge badge-danger" id="bHealthBadge">High risk</span></div>
+              <div class="gauge-wrap">
+                <div class="gauge" id="bHealthGauge"></div>
+                <div class="gauge-center"><strong id="bHealthScore">38</strong><span>/100</span></div>
+              </div>
+              <p class="muted small center" data-i18n="bdash.healthSub">Simulated from repayment load, term length and extra cost.</p>
+              <ul class="mini-list" id="bHealthList"></ul>
+            </article>
+          </div>
+
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head"><div><h3 data-i18n="bdash.upcoming">Upcoming installments</h3><p class="muted small" data-i18n="bdash.upcomingSub">From your Rin Khata loan account</p></div>
+                <button class="link-arrow" type="button" data-route="borrower/rinkhata"><span data-i18n="common.viewAll">View all</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button>
+              </div>
+              <ul class="inst-mini" id="bUpcoming"></ul>
+            </article>
+
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="bdash.referral">Referral status</h3>
+                <button class="link-arrow" type="button" data-route="borrower/referrals"><span data-i18n="common.viewAll">View all</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button>
+              </div>
+              <div id="bReferralStatus"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <div class="card-head"><h3 data-i18n="bdash.activity">Recent activity</h3><span class="badge badge-soft" data-i18n="common.demo">Demo</span></div>
+            <ul class="activity" id="bActivity"></ul>
+          </article>
+        </section>
+
+        <!-- BORROWER: CALCULATOR -->
+        <section class="page" data-page="borrower/calculator">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.reality">Debt Reality Check</span>
+              <h1 data-i18n="calc.title">What does your loan really cost?</h1>
+              <p class="muted" data-i18n="calc.sub">Enter the loan exactly as it was agreed with the lender. Nothing is shared anywhere.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" id="loadSampleBtn"><svg class="ic ic-sm"><use href="#i-refresh"></use></svg><span data-i18n="calc.sample">Load sample loan</span></button>
+          </div>
+
+          <div class="grid-form">
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="calc.formTitle">Loan details</h3><span class="badge badge-soft" data-i18n="common.illustrative">Illustrative</span></div>
+              <form id="calcForm" novalidate>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="calc.occupation">Occupation</span>
+                    <input class="input" id="cOccupation" value="Vegetable Vendor" />
+                    <em class="err" data-err="cOccupation"></em>
+                  </label>
+                  <label class="field">
+                    <span class="label" data-i18n="calc.income">Monthly Income (BDT)</span>
+                    <input class="input" id="cIncome" type="number" min="1" step="100" value="18000" />
+                    <em class="err" data-err="cIncome"></em>
+                  </label>
+                </div>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="calc.borrowed">Amount Borrowed (BDT)</span>
+                    <input class="input" id="cPrincipal" type="number" min="100" step="100" value="10000" />
+                    <em class="err" data-err="cPrincipal"></em>
+                  </label>
+                  <label class="field">
+                    <span class="label" data-i18n="calc.repayment">Total Amount to Repay (BDT)</span>
+                    <input class="input" id="cTotal" type="number" min="100" step="100" value="12000" />
+                    <em class="err" data-err="cTotal"></em>
+                  </label>
+                </div>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="calc.duration">Loan Duration (days)</span>
+                    <input class="input" id="cDays" type="number" min="1" max="3650" step="1" value="60" />
+                    <em class="err" data-err="cDays"></em>
+                  </label>
+                  <label class="field">
+                    <span class="label" data-i18n="calc.installment">Installment Amount (BDT)</span>
+                    <input class="input" id="cInstallment" type="number" min="1" step="10" value="200" />
+                    <em class="err" data-err="cInstallment"></em>
+                  </label>
+                </div>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="calc.frequency">Installment Frequency</span>
+                    <select class="select" id="cFrequency">
+                      <option value="daily" data-i18n="freq.daily">Daily</option>
+                      <option value="weekly" data-i18n="freq.weekly">Weekly</option>
+                      <option value="biweekly" data-i18n="freq.biweekly">Every 15 days</option>
+                      <option value="monthly" data-i18n="freq.monthly">Monthly</option>
+                    </select>
+                  </label>
+                  <div class="field calc-hint">
+                    <span class="label" data-i18n="calc.freqHint">Monthly equivalent</span>
+                    <p class="hint-box" id="cFreqHint">≈ 6,000 BDT / month</p>
+                  </div>
+                </div>
+                <label class="field">
+                  <span class="label" data-i18n="calc.conditions">Additional Conditions / Hidden Charges</span>
+                  <textarea class="textarea" id="cConditions" rows="3" data-i18n-ph="calc.conditionsPh" placeholder="e.g. 100 BDT weekly 'collection fee', 500 BDT deducted at handover, ID card kept with lender"></textarea>
+                </label>
+                <button class="btn btn-primary btn-block" type="submit" id="calcBtn"><svg class="ic ic-sm"><use href="#i-calc"></use></svg><span data-i18n="calc.submit">Calculate Real Cost</span></button>
+                <p class="demo-note small" data-i18n="calc.note">Rates shown are illustrative for the sample loan and are not a regulated APR quote.</p>
+              </form>
+            </article>
+
+            <div id="calcResults" class="results-col">
+              <article class="card empty-state" id="calcEmpty">
+                <span class="icon-badge teal"><svg class="ic"><use href="#i-chart"></use></svg></span>
+                <h3 data-i18n="calc.emptyTitle">Your breakdown appears here</h3>
+                <p class="muted" data-i18n="calc.emptySub">Fill in the form and press "Calculate Real Cost" to see the extra cost, income ratio and risk summary.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- BORROWER: RISK -->
+        <section class="page" data-page="borrower/risk">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.risk">Risk Analysis</span>
+              <h1 data-i18n="risk.title">How heavy is this repayment?</h1>
+              <p class="muted" data-i18n="risk.sub">A transparent, rule-based simulation of repayment pressure.</p>
+            </div>
+            <span class="badge badge-demo"><svg class="ic ic-sm"><use href="#i-info"></use></svg><span data-i18n="risk.demo">Demo Risk Assessment — Illustrative Sample Data</span></span>
+          </div>
+
+          <div class="risk-grid">
+            <article class="card risk-score-card">
+              <div class="gauge gauge-lg" id="riskGauge"></div>
+              <div class="gauge-center lg"><strong id="riskScore">0</strong><span>/100</span></div>
+              <h3 id="riskCategory">—</h3>
+              <p class="muted small" data-i18n="risk.pressureLabel">Repayment Pressure</p>
+              <div class="risk-flag" id="riskFlag">—</div>
+              <p class="demo-note small center" data-i18n="risk.note">Not a credit decision, credit score or financial advice.</p>
+            </article>
+
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="risk.indicators">Risk indicators</h3><span class="badge badge-soft" id="riskBasis">—</span></div>
+              <div class="indicator-list" id="riskIndicators"></div>
+            </article>
+          </div>
+
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="risk.observations">What we observed</h3></div>
+              <ul class="obs-list" id="riskObservations"></ul>
+            </article>
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="risk.next">Suggested next steps</h3></div>
+              <ol class="steps-list" id="riskSteps"></ol>
+              <div class="cta-row">
+                <button class="btn btn-primary btn-sm" type="button" data-route="borrower/escape"><span data-i18n="risk.cta">Compare fairer options</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button>
+                <button class="btn btn-ghost btn-sm" type="button" data-route="borrower/calculator"><span data-i18n="calc.edit">Edit loan details</span></button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- BORROWER: ESCAPE PLAN -->
+        <section class="page" data-page="borrower/escape">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.escape">Escape Plan</span>
+              <h1 data-i18n="esc.title">Find a Fairer Loan.</h1>
+              <p class="muted" data-i18n="esc.sub">Illustrative MFI/NGO plans compared against your informal loan. Sample data — not a real offer.</p>
+            </div>
+            <span class="badge badge-demo"><svg class="ic ic-sm"><use href="#i-info"></use></svg><span data-i18n="esc.demo">All partner names, rates and savings are illustrative</span></span>
+          </div>
+
+          <article class="card rate-graph-card">
+            <div class="card-head">
+              <div><h3 data-i18n="esc.graphTitle">Cost of borrowing at each rate</h3>
+                <p class="muted small" data-i18n="esc.graphSub">Extra cost added day by day at each annual rate. Every rate has its own colour — tap a rate to isolate its line.</p></div>
+              <span class="badge badge-soft" data-i18n="esc.graphBadge">Illustrative</span>
+            </div>
+            <div id="rateGraph"></div>
+          </article>
+
+          <article class="card compare-card">
+            <div class="card-head"><h3 data-i18n="esc.compare">Side-by-side comparison</h3><span class="badge badge-soft" data-i18n="esc.term">Based on your 60-day loan</span></div>
+            <div class="table-wrap">
+              <table class="table" id="compareTable"></table>
+            </div>
+          </article>
+
+          <div class="partner-grid" id="partnerCards"></div>
+
+          <article class="card note-card">
+            <span class="icon-badge gold"><svg class="ic"><use href="#i-info"></use></svg></span>
+            <div>
+              <h3 data-i18n="esc.howCalc">How these savings are estimated</h3>
+              <p data-i18n="esc.howCalcBody">Estimated repayment = principal + (principal × annual rate × loan days ÷ 365), rounded to the nearest 10 BDT. Savings = your informal total repayment − estimated repayment. Real MFI terms include processing fees, service charges, savings components and eligibility checks that this prototype does not model.</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- BORROWER: REFERRALS -->
+        <section class="page" data-page="borrower/referrals">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.referrals">My Referrals</span>
+              <h1 data-i18n="ref.title">Your referral history</h1>
+              <p class="muted" data-i18n="ref.sub">Every referral is a local demo record. Nothing is sent to any partner.</p>
+            </div>
+            <button class="btn btn-primary btn-sm" type="button" data-route="borrower/escape"><svg class="ic ic-sm"><use href="#i-trend"></use></svg><span data-i18n="ref.new">Compare & refer</span></button>
+          </div>
+          <article class="card">
+            <div class="table-wrap">
+              <table class="table" id="referralTable"></table>
+            </div>
+          </article>
+          <article class="card empty-state" id="referralEmpty" hidden>
+            <span class="icon-badge teal"><svg class="ic"><use href="#i-file"></use></svg></span>
+            <h3 data-i18n="ref.empty">No referrals yet</h3>
+            <p class="muted" data-i18n="ref.emptySub">Compare partner plans and send your first consent-based referral.</p>
+            <button class="btn btn-primary btn-sm" type="button" data-route="borrower/escape"><span data-i18n="esc.title">Find a Fairer Loan.</span></button>
+          </article>
+        </section>
+
+        <!-- BORROWER: RIN KHATA -->
+        <section class="page" data-page="borrower/rinkhata">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.rinkhata">Rin Khata</span>
+              <h1 data-i18n="rk.title">Digital loan passbook</h1>
+              <p class="muted" data-i18n="rk.sub">Shared with the MFI portal. When an officer records a payment, it appears here.</p>
+            </div>
+            <div class="page-actions">
+              <select class="select select-sm" id="rkLoanSelect" aria-label="Select loan account"></select>
+              <button class="btn btn-ghost btn-sm" type="button" id="rkStatementBtn"><svg class="ic ic-sm"><use href="#i-file"></use></svg><span data-i18n="rk.statement">Monthly statement</span></button>
+            </div>
+          </div>
+
+          <div class="stat-grid rk-stats">
+            <article class="card stat"><div class="stat-top"><span data-i18n="rk.loanAmount">Loan Amount</span><svg class="ic ic-sm muted"><use href="#i-wallet"></use></svg></div><strong class="stat-value"><span id="rkAmount">10,000</span> <small>BDT</small></strong></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="rk.totalPayable">Total Payable</span><svg class="ic ic-sm muted"><use href="#i-receipt"></use></svg></div><strong class="stat-value"><span id="rkPayable">11,000</span> <small>BDT</small></strong></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="rk.paid">Total Paid</span><svg class="ic ic-sm muted"><use href="#i-check"></use></svg></div><strong class="stat-value success"><span id="rkPaid">1,833</span> <small>BDT</small></strong></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="rk.remaining">Remaining Balance</span><svg class="ic ic-sm muted"><use href="#i-clock"></use></svg></div><strong class="stat-value"><span id="rkRemaining">9,167</span> <small>BDT</small></strong></article>
+          </div>
+
+          <article class="card">
+            <div class="card-head">
+              <div><h3 data-i18n="rk.progress">Repayment progress</h3><p class="muted small" id="rkProgressLabel">1 of 6 installments paid · 16.7%</p></div>
+              <span class="badge badge-teal" id="rkLoanId">DM-LN-0001</span>
+            </div>
+            <div class="progress progress-lg"><span id="rkProgressBar" style="width:0%"></span></div>
+            <div class="chip-row" id="rkCounts"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><h3 data-i18n="rk.schedule">Installment schedule</h3><span class="badge badge-soft" data-i18n="rk.demo">Demo ledger</span></div>
+            <div class="table-wrap">
+              <table class="table" id="rkTable"></table>
+            </div>
+          </article>
+        </section>
+
+        <!-- BORROWER: SETTINGS -->
+        <section class="page" data-page="borrower/settings">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.settings">Settings</span>
+              <h1 data-i18n="set.title">Profile & preferences</h1>
+              <p class="muted" data-i18n="set.sub">Stored locally in this browser. Changing your profile updates the MFI borrower list too.</p>
+            </div>
+          </div>
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="set.profile">Borrower profile</h3><span class="badge badge-soft" id="setBorrowerId">DM-001</span></div>
+              <form id="profileForm" novalidate>
+                <label class="field"><span class="label" data-i18n="auth.name">Full name</span><input class="input" id="pName" /></label>
+                <div class="field-row">
+                  <label class="field"><span class="label" data-i18n="calc.occupation">Occupation</span><input class="input" id="pOccupation" /></label>
+                  <label class="field"><span class="label" data-i18n="calc.income">Monthly Income (BDT)</span><input class="input" id="pIncome" type="number" min="0" step="500" /></label>
+                </div>
+                <label class="field"><span class="label" data-i18n="auth.phone">Phone (optional)</span><input class="input" id="pPhone" /></label>
+                <button class="btn btn-primary btn-sm" type="submit"><span data-i18n="set.save">Save profile</span></button>
+              </form>
+            </article>
+            <div class="stack">
+              <article class="card">
+                <div class="card-head"><h3 data-i18n="set.prefs">Preferences</h3></div>
+                <div class="pref-row">
+                  <div><strong data-i18n="set.language">Language</strong><p class="muted small" data-i18n="set.languageSub">Applies to both portals.</p></div>
+                  <div class="lang-toggle" role="group" aria-label="Language selector">
+                    <button type="button" data-lang="en">English</button>
+                    <button type="button" data-lang="bn">বাংলা</button>
+                  </div>
+                </div>
+                <div class="pref-row">
+                  <div><strong data-i18n="set.role">Active demo role</strong><p class="muted small" data-i18n="set.roleSub">Switch without logging out.</p></div>
+                  <div class="role-switch" role="group" aria-label="Demo role switcher">
+                    <button type="button" data-switch-role="borrower" class="active"><span data-i18n="role.borrower">Borrower</span></button>
+                    <button type="button" data-switch-role="mfi"><span data-i18n="role.mfi">MFI</span></button>
+                  </div>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h3 data-i18n="set.data">Demo data</h3></div>
+                <p class="muted small" data-i18n="set.dataSub">Reset returns every record — loans, payments, referrals and profile — to the original sample state.</p>
+                <button class="btn btn-danger-ghost btn-sm" type="button" data-reset-demo><svg class="ic ic-sm"><use href="#i-refresh"></use></svg><span data-i18n="set.reset">Reset demo data</span></button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================= -->
+  <!-- MFI APP                                                       -->
+  <!-- ============================================================= -->
+  <div class="view app" id="view-mfi">
+    <div class="sidebar-backdrop" data-close-sidebar hidden></div>
+    <aside class="sidebar sidebar-mfi" id="mSidebar" aria-label="MFI navigation">
+      <div class="sidebar-brand">
+        <img src="assets/logo-mark.png" alt="" width="34" height="34" />
+        <div><strong>DADON MUKTI</strong><small data-i18n="side.mfiPortal">MFI / NGO portal</small></div>
+        <button class="icon-btn sidebar-close" type="button" data-close-sidebar aria-label="Close menu"><svg class="ic"><use href="#i-x"></use></svg></button>
+      </div>
+      <div class="side-office">
+        <span class="avatar gold">BO</span>
+        <div><strong data-i18n="mfi.officer">Bikash Microfinance</strong><small data-i18n="mfi.officerRole">Field Officer · Demo</small></div>
+      </div>
+      <nav class="side-nav">
+        <span class="side-label" data-i18n="side.menu">Menu</span>
+        <button class="nav-item" data-route="mfi/overview"><svg class="ic"><use href="#i-home"></use></svg><span data-i18n="side.overview">Overview</span></button>
+        <button class="nav-item" data-route="mfi/borrowers"><svg class="ic"><use href="#i-users"></use></svg><span data-i18n="side.borrowers">Borrowers</span></button>
+        <button class="nav-item" data-route="mfi/leads"><svg class="ic"><use href="#i-file"></use></svg><span data-i18n="side.leads">Referral Leads</span><span class="badge badge-gold" id="mLeadBadge" hidden>0</span></button>
+        <span class="side-label" data-i18n="side.accounts">Accounts</span>
+        <button class="nav-item" data-route="mfi/loans"><svg class="ic"><use href="#i-bank"></use></svg><span data-i18n="side.loans">Loan Accounts</span></button>
+        <button class="nav-item" data-route="mfi/installments"><svg class="ic"><use href="#i-calendar"></use></svg><span data-i18n="side.installments">Installment Management</span></button>
+        <button class="nav-item" data-route="mfi/payments"><svg class="ic"><use href="#i-receipt"></use></svg><span data-i18n="side.payments">Payment Records</span></button>
+        <span class="side-label" data-i18n="side.supervision">Supervision</span>
+        <button class="nav-item" data-route="mfi/alerts"><svg class="ic"><use href="#i-alert"></use></svg><span data-i18n="side.alerts">Risk Alerts</span></button>
+        <button class="nav-item" data-route="mfi/reports"><svg class="ic"><use href="#i-chart"></use></svg><span data-i18n="side.reports">Reports</span></button>
+        <button class="nav-item" data-route="mfi/settings"><svg class="ic"><use href="#i-gear"></use></svg><span data-i18n="side.settings">Settings</span></button>
+      </nav>
+      <div class="side-foot">
+        <button class="btn btn-logout" type="button" data-logout><svg class="ic ic-sm"><use href="#i-logout"></use></svg><span data-i18n="side.logout">Logout</span></button>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="icon-btn app-burger" type="button" data-open-sidebar aria-label="Open menu"><svg class="ic"><use href="#i-menu"></use></svg></button>
+        <div class="topbar-title"><span class="dot-live"></span><span id="mTopTitle">Overview</span></div>
+        <div class="topbar-actions">
+          <div class="role-switch" role="group" aria-label="Demo role switcher">
+            <button type="button" data-switch-role="borrower"><svg class="ic ic-sm"><use href="#i-user"></use></svg><span data-i18n="role.borrower">Borrower</span></button>
+            <button type="button" data-switch-role="mfi" class="active"><svg class="ic ic-sm"><use href="#i-building"></use></svg><span data-i18n="role.mfi">MFI</span></button>
+          </div>
+          <div class="lang-toggle compact" role="group" aria-label="Language selector">
+            <button type="button" data-lang="en" class="active">EN</button>
+            <button type="button" data-lang="bn">বাংলা</button>
+          </div>
+          <span class="badge badge-demo hide-sm" data-i18n="common.demoData">Demo data</span>
+        </div>
+      </header>
+
+      <div class="app-content" id="mContent">
+
+        <!-- MFI: OVERVIEW -->
+        <section class="page" data-page="mfi/overview">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.mfiPortal">MFI / NGO portal</span>
+              <h1 data-i18n="mdash.title">Portfolio overview</h1>
+              <p class="muted" data-i18n="mdash.sub">Sample portfolio of 120 borrowers, plus the local demo ledger on this device.</p>
+            </div>
+            <div class="page-actions">
+              <span class="badge badge-gold" data-i18n="mdash.badge">Sample data · Demo</span>
+              <button class="btn btn-primary btn-sm" type="button" data-route="mfi/loans"><svg class="ic ic-sm"><use href="#i-plus"></use></svg><span data-i18n="mdash.newLoan">New loan account</span></button>
+            </div>
+          </div>
+
+          <div class="stat-grid">
+            <article class="card stat"><div class="stat-top"><span data-i18n="mdash.borrowers">Total Borrowers</span><span class="icon-badge teal sm"><svg class="ic ic-sm"><use href="#i-users"></use></svg></span></div><strong class="stat-value" id="mStatBorrowers">120</strong><span class="stat-foot" data-i18n="mdash.borrowersFoot">8 in the demo ledger</span></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="mdash.activeLoans">Active Loans</span><span class="icon-badge navy sm"><svg class="ic ic-sm"><use href="#i-bank"></use></svg></span></div><strong class="stat-value" id="mStatLoans">85</strong><span class="stat-foot" id="mStatLoansFoot">3 in the demo ledger</span></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="mdash.pendingRefs">Pending Referrals</span><span class="icon-badge gold sm"><svg class="ic ic-sm"><use href="#i-file"></use></svg></span></div><strong class="stat-value" id="mStatReferrals">12</strong><span class="stat-foot" data-i18n="mdash.pendingFoot">Includes your demo leads</span></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="mdash.overdue">Overdue Installments</span><span class="icon-badge danger sm"><svg class="ic ic-sm"><use href="#i-alert"></use></svg></span></div><strong class="stat-value danger" id="mStatOverdue">8</strong><span class="stat-foot" data-i18n="mdash.overdueFoot">Needs field follow-up</span></article>
+          </div>
+
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head"><div><h3 data-i18n="mdash.collection">Monthly collection</h3><p class="muted small" data-i18n="mdash.collectionSub">Sample collection in thousand BDT, 2026</p></div><span class="badge badge-soft" data-i18n="mdash.kbdt">'000 BDT</span></div>
+              <div class="chart-area" id="mCollectionChart"></div>
+              <div class="legend"><span class="legend-item"><i class="swatch teal"></i><span data-i18n="mdash.collected">Collected</span></span><span class="legend-item"><i class="swatch gold"></i><span data-i18n="mdash.target">Target</span></span></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="mdash.distribution">Loan distribution</h3><span class="badge badge-soft" data-i18n="mfi.sample">Sample</span></div>
+              <div class="donut-wrap">
+                <div class="donut" id="mDistributionChart"></div>
+                <ul class="donut-legend" id="mDistributionLegend"></ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="mdash.recentLeads">Recent referral leads</h3><button class="link-arrow" type="button" data-route="mfi/leads"><span data-i18n="common.viewAll">View all</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button></div>
+              <div class="table-wrap"><table class="table table-compact" id="mRecentLeads"></table></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="mdash.upcoming">Upcoming repayments</h3><button class="link-arrow" type="button" data-route="mfi/installments"><span data-i18n="common.manage">Manage</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button></div>
+              <ul class="inst-mini" id="mUpcomingList"></ul>
+            </article>
+          </div>
+
+          <article class="card">
+            <div class="card-head"><h3 data-i18n="mdash.alerts">Overdue alerts</h3><button class="link-arrow" type="button" data-route="mfi/alerts"><span data-i18n="common.viewAll">View all</span><svg class="ic ic-sm"><use href="#i-arrow"></use></svg></button></div>
+            <ul class="alert-strip" id="mOverdueList"></ul>
+          </article>
+        </section>
+
+        <!-- MFI: BORROWERS -->
+        <section class="page" data-page="mfi/borrowers">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.borrowers">Borrowers</span>
+              <h1 data-i18n="mb.title">Borrower directory</h1>
+              <p class="muted" data-i18n="mb.sub">Demo ledger members, including the borrower profile you can edit from the borrower portal.</p>
+            </div>
+            <div class="search-box">
+              <svg class="ic ic-sm"><use href="#i-search"></use></svg>
+              <input class="input" id="borrowerSearch" data-i18n-ph="common.search" placeholder="Search borrower or ID" />
+            </div>
+          </div>
+          <article class="card">
+            <div class="table-wrap"><table class="table" id="borrowerTable"></table></div>
+            <p class="demo-note small" data-i18n="mb.note">The portfolio total of 120 borrowers is sample data; the rows above are the local demo ledger.</p>
+          </article>
+        </section>
+
+        <!-- MFI: LEADS -->
+        <section class="page" data-page="mfi/leads">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.leads">Referral Leads</span>
+              <h1 data-i18n="ml.title">Consent-based referral leads</h1>
+              <p class="muted" data-i18n="ml.sub">Created when a borrower confirms sharing from the Escape Plan page.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" id="leadRefresh"><svg class="ic ic-sm"><use href="#i-refresh"></use></svg><span data-i18n="common.refresh">Refresh</span></button>
+          </div>
+          <article class="card">
+            <div class="table-wrap"><table class="table" id="leadsTable"></table></div>
+          </article>
+          <article class="card empty-state" id="leadsEmpty" hidden>
+            <span class="icon-badge gold"><svg class="ic"><use href="#i-file"></use></svg></span>
+            <h3 data-i18n="ml.empty">No leads yet</h3>
+            <p class="muted" data-i18n="ml.emptySub">Sign in as the borrower, open Escape Plan and send a referral. It will appear here instantly.</p>
+            <button class="btn btn-soft btn-sm" type="button" data-switch-role="borrower"><span data-i18n="ml.switch">Switch to borrower demo</span></button>
+          </article>
+        </section>
+
+        <!-- MFI: LOANS -->
+        <section class="page" data-page="mfi/loans">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.loans">Loan Accounts</span>
+              <h1 data-i18n="mln.title">Create & manage loan accounts</h1>
+              <p class="muted" data-i18n="mln.sub">A new loan account appears immediately in the borrower's Rin Khata.</p>
+            </div>
+          </div>
+          <div class="grid-form">
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="mln.formTitle">New loan account</h3><span class="badge badge-soft" data-i18n="common.demo">Demo</span></div>
+              <form id="loanForm" novalidate>
+                <label class="field">
+                  <span class="label" data-i18n="mln.borrowerId">Borrower ID</span>
+                  <select class="select" id="lBorrowerId"></select>
+                  <em class="err" data-err="lBorrowerId"></em>
+                </label>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="mln.amount">Loan Amount (BDT)</span>
+                    <input class="input" id="lAmount" type="number" min="500" step="500" value="15000" />
+                    <em class="err" data-err="lAmount"></em>
+                  </label>
+                  <label class="field">
+                    <span class="label" data-i18n="mln.total">Total Repayment (BDT)</span>
+                    <input class="input" id="lTotal" type="number" min="500" step="500" value="16500" />
+                    <em class="err" data-err="lTotal"></em>
+                  </label>
+                </div>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="mln.count">Number of Installments</span>
+                    <input class="input" id="lCount" type="number" min="1" max="60" step="1" value="6" />
+                    <em class="err" data-err="lCount"></em>
+                  </label>
+                  <label class="field">
+                    <span class="label" data-i18n="mln.installment">Installment Amount (BDT)</span>
+                    <input class="input" id="lInstallment" type="number" min="1" step="1" readonly aria-readonly="true" />
+                    <em class="err" data-err="lInstallment"></em>
+                  </label>
+                </div>
+                <div class="field-row">
+                  <label class="field">
+                    <span class="label" data-i18n="mln.frequency">Installment Frequency</span>
+                    <select class="select" id="lFrequency">
+                      <option value="monthly" data-i18n="freq.monthly">Monthly</option>
+                      <option value="weekly" data-i18n="freq.weekly">Weekly</option>
+                      <option value="biweekly" data-i18n="freq.biweekly">Every 15 days</option>
+                      <option value="daily" data-i18n="freq.daily">Daily</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span class="label" data-i18n="mln.firstDue">First Due Date</span>
+                    <input class="input" id="lFirstDue" type="date" />
+                    <em class="err" data-err="lFirstDue"></em>
+                  </label>
+                </div>
+                <button class="btn btn-primary btn-block" type="submit"><svg class="ic ic-sm"><use href="#i-plus"></use></svg><span data-i18n="mln.submit">Create Loan Account</span></button>
+                <p class="demo-note small" data-i18n="mln.note">Installment amounts are generated automatically, with any rounding remainder added to the final installment.</p>
+              </form>
+            </article>
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="mln.list">Demo loan accounts</h3><span class="badge badge-soft" id="loanCountBadge">3</span></div>
+              <div id="loanList" class="loan-list"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- MFI: INSTALLMENTS -->
+        <section class="page" data-page="mfi/installments">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.installments">Installment Management</span>
+              <h1 data-i18n="mi.title">Live collection demo</h1>
+              <p class="muted" data-i18n="mi.sub">Mark an installment paid and watch it update in the borrower's Rin Khata.</p>
+            </div>
+            <span class="badge badge-demo"><svg class="ic ic-sm"><use href="#i-info"></use></svg><span data-i18n="mi.demo">MFI officers only · Demo ledger</span></span>
+          </div>
+          <div class="toolbar">
+            <div class="filter-group" id="instFilter" role="group" aria-label="Filter installments">
+              <button type="button" class="active" data-filter="all" data-i18n="common.all">All</button>
+              <button type="button" data-filter="due" data-i18n="status.due">Due</button>
+              <button type="button" data-filter="overdue" data-i18n="status.overdue">Overdue</button>
+              <button type="button" data-filter="paid" data-i18n="status.paid">Paid</button>
+              <button type="button" data-filter="upcoming" data-i18n="status.upcoming">Upcoming</button>
+            </div>
+            <div class="search-box">
+              <svg class="ic ic-sm"><use href="#i-search"></use></svg>
+              <input class="input" id="instSearch" data-i18n-ph="mi.search" placeholder="Search borrower or loan ID" />
+            </div>
+          </div>
+          <article class="card">
+            <div class="table-wrap"><table class="table" id="installmentTable"></table></div>
+            <p class="demo-note small" data-i18n="mi.note">Payments recorded here generate a demo reference and can be downloaded as a PDF receipt. No real money moves.</p>
+          </article>
+        </section>
+
+        <!-- MFI: PAYMENTS -->
+        <section class="page" data-page="mfi/payments">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.payments">Payment Records</span>
+              <h1 data-i18n="mp.title">Collection records</h1>
+              <p class="muted" data-i18n="mp.sub">Every simulated payment with its demo reference and downloadable receipt.</p>
+            </div>
+            <span class="badge badge-soft" id="paymentCountBadge">0</span>
+          </div>
+          <article class="card">
+            <div class="table-wrap"><table class="table" id="paymentTable"></table></div>
+          </article>
+        </section>
+
+        <!-- MFI: ALERTS -->
+        <section class="page" data-page="mfi/alerts">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.alerts">Risk Alerts</span>
+              <h1 data-i18n="ma.title">Field follow-up queue</h1>
+              <p class="muted" data-i18n="ma.sub">Simulated alerts from the sample portfolio and the demo ledger.</p>
+            </div>
+            <span class="badge badge-demo" data-i18n="ma.demo">Demo Risk Assessment — Illustrative Sample Data</span>
+          </div>
+          <div class="alert-grid" id="alertList"></div>
+        </section>
+
+        <!-- MFI: REPORTS -->
+        <section class="page" data-page="mfi/reports">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.reports">Reports</span>
+              <h1 data-i18n="mr.title">Portfolio reports</h1>
+              <p class="muted" data-i18n="mr.sub">Sample portfolio metrics with the local demo ledger figures included.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" id="printReportBtn"><svg class="ic ic-sm"><use href="#i-file"></use></svg><span data-i18n="mr.print">Print / save report</span></button>
+          </div>
+          <div class="stat-grid">
+            <article class="card stat"><div class="stat-top"><span data-i18n="mr.disbursed">Disbursed (sample)</span></div><strong class="stat-value">4.82M <small>BDT</small></strong><span class="stat-foot" data-i18n="mr.disbursedFoot">85 active loans</span></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="mr.collected">Collected (sample)</span></div><strong class="stat-value success">3.91M <small>BDT</small></strong><span class="stat-foot" data-i18n="mr.collectedFoot">81% of expected</span></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="mr.par">Portfolio at risk</span></div><strong class="stat-value">4.6%</strong><span class="stat-foot" data-i18n="mr.parFoot">30+ days overdue</span></article>
+            <article class="card stat"><div class="stat-top"><span data-i18n="mr.recovery">Recovery rate</span></div><strong class="stat-value">96.2%</strong><span class="stat-foot" data-i18n="mr.recoveryFoot">Trailing 6 months</span></article>
+          </div>
+          <div class="grid-main">
+            <article class="card"><div class="card-head"><h3 data-i18n="mr.trend">Collection trend</h3><span class="badge badge-soft" data-i18n="mdash.kbdt">'000 BDT</span></div><div class="chart-area" id="reportChart"></div></article>
+            <article class="card"><div class="card-head"><h3 data-i18n="mr.local">Local demo ledger</h3></div><div class="table-wrap"><table class="table table-compact" id="reportTable"></table></div></article>
+          </div>
+          <article class="card">
+            <div class="card-head"><h3 data-i18n="mr.breakdown">Product breakdown</h3><span class="badge badge-soft" data-i18n="mfi.sample">Sample</span></div>
+            <div class="table-wrap"><table class="table" id="productTable"></table></div>
+          </article>
+        </section>
+
+        <!-- MFI: SETTINGS -->
+        <section class="page" data-page="mfi/settings">
+          <div class="page-head">
+            <div>
+              <span class="eyebrow" data-i18n="side.settings">Settings</span>
+              <h1 data-i18n="ms.title">Officer settings</h1>
+              <p class="muted" data-i18n="ms.sub">Branch profile is sample data. Preferences apply to this browser.</p>
+            </div>
+          </div>
+          <div class="grid-main">
+            <article class="card">
+              <div class="card-head"><h3 data-i18n="ms.branch">Branch profile</h3><span class="badge badge-soft" data-i18n="mfi.sample">Sample</span></div>
+              <div class="kv-list">
+                <div><span data-i18n="ms.org">Organisation</span><strong>Bikash Microfinance</strong></div>
+                <div><span data-i18n="ms.officer">Field officer</span><strong>Nusrat Jahan</strong></div>
+                <div><span data-i18n="ms.branchName">Branch</span><strong>Mirpur Branch · Dhaka</strong></div>
+                <div><span data-i18n="ms.code">Partner code</span><strong>PARTNER-A-01</strong></div>
+              </div>
+              <p class="demo-note small" data-i18n="ms.note">Partner A of three illustrative partners used in the borrower Escape Plan.</p>
+            </article>
+            <div class="stack">
+              <article class="card">
+                <div class="card-head"><h3 data-i18n="set.prefs">Preferences</h3></div>
+                <div class="pref-row">
+                  <div><strong data-i18n="set.language">Language</strong><p class="muted small" data-i18n="set.languageSub">Applies to both portals.</p></div>
+                  <div class="lang-toggle" role="group" aria-label="Language selector">
+                    <button type="button" data-lang="en">English</button>
+                    <button type="button" data-lang="bn">বাংলা</button>
+                  </div>
+                </div>
+                <div class="pref-row">
+                  <div><strong data-i18n="set.role">Active demo role</strong><p class="muted small" data-i18n="set.roleSub">Switch without logging out.</p></div>
+                  <div class="role-switch" role="group" aria-label="Demo role switcher">
+                    <button type="button" data-switch-role="borrower"><span data-i18n="role.borrower">Borrower</span></button>
+                    <button type="button" data-switch-role="mfi" class="active"><span data-i18n="role.mfi">MFI</span></button>
+                  </div>
+                </div>
+              </article>
+              <article class="card">
+                <div class="card-head"><h3 data-i18n="set.data">Demo data</h3></div>
+                <p class="muted small" data-i18n="ms.dataSub">Reset clears revenue receipts, referrals and loan accounts created during the demo.</p>
+                <button class="btn btn-danger-ghost btn-sm" type="button" data-reset-demo><svg class="ic ic-sm"><use href="#i-refresh"></use></svg><span data-i18n="set.reset">Reset demo data</span></button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<div id="modal-root"></div>
+<div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+<noscript>
+  <div style="padding:24px;font-family:system-ui;background:#101E2D;color:#fff;text-align:center">
+    Dadon Mukti is an interactive prototype and needs JavaScript enabled.
+  </div>
+</noscript>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+<script src="story.js"></script>
+<script src="motion.js" defer></script>
+</body>
+</html>
