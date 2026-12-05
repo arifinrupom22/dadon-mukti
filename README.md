@@ -119,7 +119,8 @@ The `scikit-learn` risk model and the MFI matching described in the pitch are **
 
 | Production step | Tool |
 | --- | --- |
-| Code and interface implementation | AI coding assistants — Codebuff (agent running Anthropic Claude models) and Claude, used for drafting and refactoring HTML/CSS/JS |
+| Code and interface implementation | **Freebuff** AI coding agent — used for the bulk of the HTML/CSS/JS work (pages, story animation, dashboards, charts) |
+| Additional code help and review | Claude, used for a smaller part of the implementation and for second opinions |
 | Copy, English/Bangla strings, and documentation drafting | Claude |
 | Review, testing, and all design decisions | Team QUO_RUM |
 
