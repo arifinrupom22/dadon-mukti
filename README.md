@@ -8,7 +8,7 @@
   <p>
     <a href="https://dadon-mukti.vercel.app"><strong>🌐 Live Demo</strong></a>
     &nbsp;·&nbsp;
-    <a href="Dadon_Mukti_Pitch_Deck.pdf">Pitch Deck</a>
+    <a href="Dadon_Mukti_Pitch_Deck_Final.pdf">Pitch Deck</a>
     &nbsp;·&nbsp;
     <a href="LICENSE">License</a>
   </p>
@@ -65,7 +65,7 @@ Opening `index.html` directly also works. A local server is recommended so the `
 | README with AI tools/APIs disclosed | This README, section **[AI tools and APIs used](#ai-tools-and-apis-used)** |
 | Publicly deployed frontend mockup | <https://dadon-mukti.vercel.app> |
 | Public or unlisted video pitch (≤ 3 minutes) | [Watch the pitch video on YouTube](https://youtu.be/L_Z79nGhXGU) — AI-generated, labelled as AI-generated; tool list in the disclosure below |
-| Pitch deck | [`Dadon_Mukti_Pitch_Deck.pdf`](./Dadon_Mukti_Pitch_Deck.pdf) |
+| Pitch deck | [`Dadon_Mukti_Pitch_Deck_Final.pdf`](./Dadon_Mukti_Pitch_Deck_Final.pdf) |
 
 ## How it works
 
@@ -162,7 +162,7 @@ The MIT license in this repository covers the Dadon Mukti code and documentation
 | [`motion.css`](./motion.css) · [`motion.js`](./motion.js) | Interface motion effects |
 | [`script.js`](./script.js) | Language strings, navigation, demo state, calculations, rendering, and PDF receipts |
 | [`assets/`](./assets) | Dadon Mukti logo, brand artwork, and local animation dependencies |
-| [`Dadon_Mukti_Pitch_Deck.pdf`](./Dadon_Mukti_Pitch_Deck.pdf) | Aethermind pitch deck |
+| [`Dadon_Mukti_Pitch_Deck_Final.pdf`](./Dadon_Mukti_Pitch_Deck_Final.pdf) | Aethermind pitch deck |
 | [`LICENSE`](./LICENSE) | MIT license |
 
 ## Demo data and privacy
