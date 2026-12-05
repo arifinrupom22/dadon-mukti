@@ -64,7 +64,7 @@ Opening `index.html` directly also works. A local server is recommended so the `
 | Open-source license (MIT / Apache 2.0) | **MIT** — see [`LICENSE`](./LICENSE) |
 | README with AI tools/APIs disclosed | This README, section **[AI tools and APIs used](#ai-tools-and-apis-used)** |
 | Publicly deployed frontend mockup | <https://dadon-mukti.vercel.app> |
-| Public or unlisted video pitch (≤ 3 minutes) | AI-generated pitch video, labelled as AI-generated; tool list in the disclosure below |
+| Public or unlisted video pitch (≤ 3 minutes) | [Watch the pitch video on YouTube](https://youtu.be/L_Z79nGhXGU) — AI-generated, labelled as AI-generated; tool list in the disclosure below |
 | Pitch deck | [`Dadon_Mukti_Pitch_Deck.pdf`](./Dadon_Mukti_Pitch_Deck.pdf) |
 
 ## How it works
